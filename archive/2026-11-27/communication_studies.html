@@ -1,0 +1,734 @@
+<!DOCTYPE html>
+
+<html lang="en">
+<head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1" name="viewport"/>
+<meta content="A weekly basket with the latest published research in political science." name="description"/>
+<meta content="Moritz Marbach" name="author"/>
+<title>Paper Picnic 🧺: Communication Studies</title>
+<!-- FOUC Prevention: Set theme before styles load -->
+<script>
+        (function () {
+            const theme = localStorage.getItem('theme') ||
+                (window.matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light');
+            document.documentElement.setAttribute('data-theme', theme);
+        })();
+    </script>
+<link href="./assets/vendor/css/inter-fonts.css" rel="stylesheet"/>
+<link href="/assets/icons/apple-touch-icon.png" rel="apple-touch-icon" sizes="180x180"/>
+<link href="/assets/icons/favicon-32x32.png" rel="icon" sizes="32x32" type="image/png"/>
+<link href="/assets/icons/favicon-16x16.png" rel="icon" sizes="16x16" type="image/png"/>
+<link href="/assets/icons/site.webmanifest" rel="manifest"/>
+<link color="#5bbad5" href="/assets/icons/safari-pinned-tab.svg" rel="mask-icon"/>
+<link href="/assets/icons/favicon.ico" rel="shortcut icon"/>
+<meta content="#da532c" name="msapplication-TileColor"/>
+<meta content="/assets/icons/browserconfig.xml" name="msapplication-config"/>
+<meta content="#ffffff" name="theme-color"/>
+<script src="./assets/vendor/js/jquery-3.7.1.min.js"></script>
+<script src="./assets/vendor/js/sortable-1.15.0.min.js"></script>
+<script src="./assets/vendor/js/bootstrap-5.3.3.bundle.min.js"></script>
+<script src="./assets/js/storage.js"></script>
+<script src="./assets/js/custom.js"></script>
+<link href="./assets/vendor/css/bootstrap-5.3.3.min.css" rel="stylesheet"/>
+<link href="./assets/css/custom.css" rel="stylesheet"/>
+
+</head>
+<body class="d-flex flex-column min-vh-100">
+</body>
+<svg style="display: none;" xmlns="http://www.w3.org/2000/svg">
+<symbol id="check2" viewbox="0 0 16 16">
+<path d="M13.854 3.646a.5.5 0 0 1 0 .708l-7 7a.5.5 0 0 1-.708 0l-3.5-3.5a.5.5 0 1 1 .708-.708L6.5 10.293l6.646-6.647a.5.5 0 0 1 .708 0z"></path>
+</symbol>
+<symbol id="circle-half" viewbox="0 0 16 16">
+<path d="M8 15A7 7 0 1 0 8 1v14zm0 1A8 8 0 1 1 8 0a8 8 0 0 1 0 16z"></path>
+</symbol>
+<symbol id="moon-stars" viewbox="0 0 16 16">
+<path d="M6 .278a.768.768 0 0 1 .08.858 7.208 7.208 0 0 0-.878 3.46c0 4.021 3.278 7.277 7.318 7.277.527 0 1.04-.055 1.533-.16a.787.787 0 0 1 .81.316.733.733 0 0 1-.031.893A8.349 8.349 0 0 1 8.344 16C3.734 16 0 12.286 0 7.71 0 4.266 2.114 1.312 5.124.06A.752.752 0 0 1 6 .278zM4.858 1.311A7.269 7.269 0 0 0 1.025 7.71c0 4.02 3.279 7.276 7.319 7.276a7.316 7.316 0 0 0 5.205-2.162c-.337.042-.68.063-1.029.063-4.61 0-8.343-3.714-8.343-8.29 0-1.167.242-2.278.681-3.286z"></path>
+<path d="M10.794 3.148a.217.217 0 0 1 .412 0l.387 1.162c.173.518.579.924 1.097 1.097l1.162.387a.217.217 0 0 1 0 .412l-1.162.387a1.734 1.734 0 0 0-1.097 1.097l-.387 1.162a.217.217 0 0 1-.412 0l-.387-1.162A1.734 1.734 0 0 0 9.31 6.593l-1.162-.387a.217.217 0 0 1 0-.412l1.162-.387a1.734 1.734 0 0 0 1.097-1.097l.387-1.162zM13.863.099a.145.145 0 0 1 .274 0l.258.774c.115.346.386.617.732.732l.774.258a.145.145 0 0 1 0 .274l-.774.258a1.156 1.156 0 0 0-.732.732l-.258.774a.145.145 0 0 1-.274 0l-.258-.774a1.156 1.156 0 0 0-.732-.732l-.774-.258a.145.145 0 0 1 0-.274l.774-.258c.346-.115.617-.386.732-.732L13.863.1z"></path>
+</symbol>
+<symbol id="sun" viewbox="0 0 16 16">
+<path d="M8 11a3 3 0 1 1 0-6 3 3 0 0 1 0 6zm0 1a4 4 0 1 0 0-8 4 4 0 0 0 0 8zM8 0a.5.5 0 0 1 .5.5v2a.5.5 0 0 1-1 0v-2A.5.5 0 0 1 8 0zm0 13a.5.5 0 0 1 .5.5v2a.5.5 0 0 1-1 0v-2A.5.5 0 0 1 8 13zm8-5a.5.5 0 0 1-.5.5h-2a.5.5 0 0 1 0-1h2a.5.5 0 0 1 .5.5zM3 8a.5.5 0 0 1-.5.5h-2a.5.5 0 0 1 0-1h2A.5.5 0 0 1 3 8zm10.657-5.657a.5.5 0 0 1 0 .707l-1.414 1.415a.5.5 0 1 1-.707-.708l1.414-1.414a.5.5 0 0 1 .707 0zm-9.193 9.193a.5.5 0 0 1 0 .707L3.05 13.657a.5.5 0 0 1-.707-.707l1.414-1.414a.5.5 0 0 1 .707 0zm9.193 2.121a.5.5 0 0 1-.707 0l-1.414-1.414a.5.5 0 0 1 .707-.707l1.414 1.414a.5.5 0 0 1 0 .707zM4.464 4.465a.5.5 0 0 1-.707 0L2.343 3.05a.5.5 0 1 1 .707-.707l1.414 1.414a.5.5 0 0 1 0 .708z"></path>
+</symbol>
+</svg>
+<div class="secondary-nav-bar" style="background: #f59e0b !important; color: #1a1a1a !important;">
+<div class="container-fluid d-flex justify-content-between align-items-center">
+<div>
+    📦 Archived edition · November 27, 2026 · You are viewing a past issue.
+    <a href="https://www.paper-picnic.com/" style="color: #1a1a1a; font-weight: 600; text-decoration: underline;">Go to current →</a>
+</div>
+<button aria-label="Toggle theme" class="btn btn-link p-0" id="bd-theme" style="color: var(--color-text-primary);" type="button">
+<svg class="bi theme-icon-active" fill="currentColor" height="16" width="16">
+<use href="#circle-half"></use>
+</svg>
+</button></div>
+</div>
+<nav class="navbar navbar-expand-lg navbar-custom fixed-top">
+<div class="container-fluid">
+<a class="navbar-brand" href="/archive/2026-11-27/">Paper Picnic 🧺</a>
+<button aria-controls="navbarCollapse" aria-expanded="false" aria-label="Toggle navigation" class="navbar-toggler" data-bs-target="#navbarCollapse" data-bs-toggle="collapse" type="button">
+<span class="navbar-toggler-icon"></span>
+</button>
+<div class="collapse navbar-collapse" id="navbarCollapse">
+<ul class="navbar-nav me-auto mb-2 mb-md-0">
+<li class="nav-item dropdown">
+<a aria-expanded="false" class="nav-link dropdown-toggle" data-bs-toggle="dropdown" href="#" id="politicsDropdown" role="button">
+                        Politics
+                    </a>
+<ul aria-labelledby="politicsDropdown" class="dropdown-menu">
+<li><a class="dropdown-item" href="/archive/2026-11-27/political_science">Political Science</a></li>
+<li><a class="dropdown-item" href="/archive/2026-11-27/public_administration">Public Administration</a></li>
+<li><a class="dropdown-item" href="/archive/2026-11-27/international_relations">International Relations</a></li>
+</ul>
+</li>
+<li class="nav-item">
+<a class="nav-link text-nowrap" href="/archive/2026-11-27/economics">
+                        Economics
+                    </a>
+</li>
+<li class="nav-item">
+<a class="nav-link text-nowrap" href="/archive/2026-11-27/sociology">
+                        Sociology
+                    </a>
+</li>
+<li class="nav-item">
+<a class="nav-link text-nowrap" href="/archive/2026-11-27/multidisciplinary">
+                        Multidisciplinary
+                    </a>
+</li>
+<li class="nav-item dropdown">
+<a aria-expanded="false" class="nav-link dropdown-toggle" data-bs-toggle="dropdown" href="#" id="navbarDropdown" role="button">
+                        More
+                    </a>
+<ul aria-labelledby="navbarDropdown" class="dropdown-menu">
+<li><a class="dropdown-item" href="/archive/2026-11-27/migration_studies">Migration Studies</a></li>
+<li><a class="dropdown-item" href="/archive/2026-11-27/communication_studies">Communication Studies</a></li>
+<li><a class="dropdown-item" href="/archive/2026-11-27/environmental_studies">Environmental Studies</a></li>
+<li><hr class="dropdown-divider"/></li>
+<li><a class="dropdown-item" href="/archive/2026-11-27/working_papers">
+<div>🔥 Working Papers</div>
+<small class="text-muted">SocArXiv/OSF Preprints</small>
+</a></li>
+</ul>
+</li>
+</ul>
+<ul class="navbar-nav ms-auto mb-2 mb-md-0 align-items-center"><li class="nav-item">
+<a aria-controls="settingsOffcanvas" class="nav-link text-nowrap" data-bs-toggle="offcanvas" href="#settingsOffcanvas" role="button">
+                        ⚙️ Customize
+                    </a>
+</li><li class="nav-item">
+<a aria-disabled="true" class="nav-link text-nowrap" style="pointer-events: none; opacity: 0.5; cursor: default;" tabindex="-1">
+                        📨 Notifications
+                    </a>
+</li>
+</ul>
+</div>
+</div>
+</nav><div class="filter-banner" id="filter-banner" style="display: none;">
+<div class="container-fluid d-flex justify-content-between align-items-center">
+<div class="filter-banner-text">
+<span id="filter-banner-icon">🔍</span>
+<span id="filter-banner-message">Filters active</span>
+</div>
+<div class="d-flex align-items-center gap-2">
+<a class="filter-banner-link" data-bs-toggle="offcanvas" href="#settingsOffcanvas">Edit filters</a>
+<button aria-label="Dismiss banner" class="filter-banner-dismiss" id="filter-banner-dismiss">×</button>
+</div>
+</div>
+</div>
+<!-- 7 * 24 * 60 * 60  =  -->
+<!-- 1 * 24 * 60 * 60  =  -->
+<div aria-labelledby="settingsOffcanvasLabel" class="offcanvas offcanvas-end" data-bs-backdrop="false" data-bs-scroll="true" id="settingsOffcanvas" tabindex="-1">
+<div class="offcanvas-header">
+<h5 class="offcanvas-title" id="settingsOffcanvasLabel">Customize</h5>
+<button aria-label="Close" class="btn-close" data-bs-dismiss="offcanvas" type="button"></button>
+</div>
+<div class="offcanvas-body">
+<div class="row mb-4 g-3">
+<div class="col-12">
+<div class="settings-item">
+<div class="form-check form-switch flex-grow-1">
+<input class="form-check-input" id="global-expand-abstracts" type="checkbox"/>
+<label class="form-check-label" for="global-expand-abstracts">📖 Expand abstracts</label>
+</div>
+</div>
+</div>
+</div>
+<hr/>
+<h6>Journals</h6>
+<div class="row g-2 mt-2" id="journal-settings-list">
+<div class="col-12 mb-2 draggable-item" data-id="19312458">
+<div class="journal-setting-item">
+<div class="drag-handle me-3 text-muted" style="cursor: grab;">
+<svg fill="none" height="20" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" viewbox="0 0 24 24" width="20">
+<circle cx="9" cy="5" r="1"></circle>
+<circle cx="9" cy="12" r="1"></circle>
+<circle cx="9" cy="19" r="1"></circle>
+<circle cx="15" cy="5" r="1"></circle>
+<circle cx="15" cy="12" r="1"></circle>
+<circle cx="15" cy="19" r="1"></circle>
+</svg>
+</div>
+<div class="form-check form-switch flex-grow-1">
+<input checked="" class="form-check-input journal-visibility" id="switch-19312458" type="checkbox"/>
+<label class="form-check-label text-truncate" for="switch-19312458" style="max-width: 300px;" title="Communication Methods and Measures">
+                            Communication Methods and Measures
+                        </label>
+</div>
+</div>
+</div>
+<div class="col-12 mb-2 draggable-item" data-id="10584609">
+<div class="journal-setting-item">
+<div class="drag-handle me-3 text-muted" style="cursor: grab;">
+<svg fill="none" height="20" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" viewbox="0 0 24 24" width="20">
+<circle cx="9" cy="5" r="1"></circle>
+<circle cx="9" cy="12" r="1"></circle>
+<circle cx="9" cy="19" r="1"></circle>
+<circle cx="15" cy="5" r="1"></circle>
+<circle cx="15" cy="12" r="1"></circle>
+<circle cx="15" cy="19" r="1"></circle>
+</svg>
+</div>
+<div class="form-check form-switch flex-grow-1">
+<input checked="" class="form-check-input journal-visibility" id="switch-10584609" type="checkbox"/>
+<label class="form-check-label text-truncate" for="switch-10584609" style="max-width: 300px;" title="Political Communication">
+                            Political Communication
+                        </label>
+</div>
+</div>
+</div>
+<div class="col-12 mb-2 draggable-item" data-id="00219916">
+<div class="journal-setting-item">
+<div class="drag-handle me-3 text-muted" style="cursor: grab;">
+<svg fill="none" height="20" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" viewbox="0 0 24 24" width="20">
+<circle cx="9" cy="5" r="1"></circle>
+<circle cx="9" cy="12" r="1"></circle>
+<circle cx="9" cy="19" r="1"></circle>
+<circle cx="15" cy="5" r="1"></circle>
+<circle cx="15" cy="12" r="1"></circle>
+<circle cx="15" cy="19" r="1"></circle>
+</svg>
+</div>
+<div class="form-check form-switch flex-grow-1">
+<input checked="" class="form-check-input journal-visibility" id="switch-00219916" type="checkbox"/>
+<label class="form-check-label text-truncate" for="switch-00219916" style="max-width: 300px;" title="Journal of Communication">
+                            Journal of Communication
+                        </label>
+</div>
+</div>
+</div>
+<div class="col-12 mb-2 draggable-item" data-id="10836101">
+<div class="journal-setting-item">
+<div class="drag-handle me-3 text-muted" style="cursor: grab;">
+<svg fill="none" height="20" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" viewbox="0 0 24 24" width="20">
+<circle cx="9" cy="5" r="1"></circle>
+<circle cx="9" cy="12" r="1"></circle>
+<circle cx="9" cy="19" r="1"></circle>
+<circle cx="15" cy="5" r="1"></circle>
+<circle cx="15" cy="12" r="1"></circle>
+<circle cx="15" cy="19" r="1"></circle>
+</svg>
+</div>
+<div class="form-check form-switch flex-grow-1">
+<input checked="" class="form-check-input journal-visibility" id="switch-10836101" type="checkbox"/>
+<label class="form-check-label text-truncate" for="switch-10836101" style="max-width: 300px;" title="Journal of Computer-Mediated Communication">
+                            Journal of Computer-Mediated Communication
+                        </label>
+</div>
+</div>
+</div>
+<div class="col-12 mb-2 draggable-item" data-id="19401612">
+<div class="journal-setting-item">
+<div class="drag-handle me-3 text-muted" style="cursor: grab;">
+<svg fill="none" height="20" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" viewbox="0 0 24 24" width="20">
+<circle cx="9" cy="5" r="1"></circle>
+<circle cx="9" cy="12" r="1"></circle>
+<circle cx="9" cy="19" r="1"></circle>
+<circle cx="15" cy="5" r="1"></circle>
+<circle cx="15" cy="12" r="1"></circle>
+<circle cx="15" cy="19" r="1"></circle>
+</svg>
+</div>
+<div class="form-check form-switch flex-grow-1">
+<input checked="" class="form-check-input journal-visibility" id="switch-19401612" type="checkbox"/>
+<label class="form-check-label text-truncate" for="switch-19401612" style="max-width: 300px;" title="International Journal of Press-Politics">
+                            International Journal of Press-Politics
+                        </label>
+</div>
+</div>
+</div>
+<div class="col-12 mb-2 draggable-item" data-id="20563051">
+<div class="journal-setting-item">
+<div class="drag-handle me-3 text-muted" style="cursor: grab;">
+<svg fill="none" height="20" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" viewbox="0 0 24 24" width="20">
+<circle cx="9" cy="5" r="1"></circle>
+<circle cx="9" cy="12" r="1"></circle>
+<circle cx="9" cy="19" r="1"></circle>
+<circle cx="15" cy="5" r="1"></circle>
+<circle cx="15" cy="12" r="1"></circle>
+<circle cx="15" cy="19" r="1"></circle>
+</svg>
+</div>
+<div class="form-check form-switch flex-grow-1">
+<input checked="" class="form-check-input journal-visibility" id="switch-20563051" type="checkbox"/>
+<label class="form-check-label text-truncate" for="switch-20563051" style="max-width: 300px;" title="Social Media + Society">
+                            Social Media + Society
+                        </label>
+</div>
+</div>
+</div>
+<div class="col-12 mb-2 draggable-item" data-id="21670811">
+<div class="journal-setting-item">
+<div class="drag-handle me-3 text-muted" style="cursor: grab;">
+<svg fill="none" height="20" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" viewbox="0 0 24 24" width="20">
+<circle cx="9" cy="5" r="1"></circle>
+<circle cx="9" cy="12" r="1"></circle>
+<circle cx="9" cy="19" r="1"></circle>
+<circle cx="15" cy="5" r="1"></circle>
+<circle cx="15" cy="12" r="1"></circle>
+<circle cx="15" cy="19" r="1"></circle>
+</svg>
+</div>
+<div class="form-check form-switch flex-grow-1">
+<input checked="" class="form-check-input journal-visibility" id="switch-21670811" type="checkbox"/>
+<label class="form-check-label text-truncate" for="switch-21670811" style="max-width: 300px;" title="Digital Journalism">
+                            Digital Journalism
+                        </label>
+</div>
+</div>
+</div>
+<div class="col-12 mb-2 draggable-item" data-id="14614448">
+<div class="journal-setting-item">
+<div class="drag-handle me-3 text-muted" style="cursor: grab;">
+<svg fill="none" height="20" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" viewbox="0 0 24 24" width="20">
+<circle cx="9" cy="5" r="1"></circle>
+<circle cx="9" cy="12" r="1"></circle>
+<circle cx="9" cy="19" r="1"></circle>
+<circle cx="15" cy="5" r="1"></circle>
+<circle cx="15" cy="12" r="1"></circle>
+<circle cx="15" cy="19" r="1"></circle>
+</svg>
+</div>
+<div class="form-check form-switch flex-grow-1">
+<input checked="" class="form-check-input journal-visibility" id="switch-14614448" type="checkbox"/>
+<label class="form-check-label text-truncate" for="switch-14614448" style="max-width: 300px;" title="New Media &amp; Society">
+                            New Media &amp; Society
+                        </label>
+</div>
+</div>
+</div>
+<div class="col-12 mb-2 draggable-item" data-id="00936502">
+<div class="journal-setting-item">
+<div class="drag-handle me-3 text-muted" style="cursor: grab;">
+<svg fill="none" height="20" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" viewbox="0 0 24 24" width="20">
+<circle cx="9" cy="5" r="1"></circle>
+<circle cx="9" cy="12" r="1"></circle>
+<circle cx="9" cy="19" r="1"></circle>
+<circle cx="15" cy="5" r="1"></circle>
+<circle cx="15" cy="12" r="1"></circle>
+<circle cx="15" cy="19" r="1"></circle>
+</svg>
+</div>
+<div class="form-check form-switch flex-grow-1">
+<input checked="" class="form-check-input journal-visibility" id="switch-00936502" type="checkbox"/>
+<label class="form-check-label text-truncate" for="switch-00936502" style="max-width: 300px;" title="Communication Research">
+                            Communication Research
+                        </label>
+</div>
+</div>
+</div>
+<div class="col-12 mb-2 draggable-item" data-id="19442866">
+<div class="journal-setting-item">
+<div class="drag-handle me-3 text-muted" style="cursor: grab;">
+<svg fill="none" height="20" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" viewbox="0 0 24 24" width="20">
+<circle cx="9" cy="5" r="1"></circle>
+<circle cx="9" cy="12" r="1"></circle>
+<circle cx="9" cy="19" r="1"></circle>
+<circle cx="15" cy="5" r="1"></circle>
+<circle cx="15" cy="12" r="1"></circle>
+<circle cx="15" cy="19" r="1"></circle>
+</svg>
+</div>
+<div class="form-check form-switch flex-grow-1">
+<input checked="" class="form-check-input journal-visibility" id="switch-19442866" type="checkbox"/>
+<label class="form-check-label text-truncate" for="switch-19442866" style="max-width: 300px;" title="Policy and Internet">
+                            Policy and Internet
+                        </label>
+</div>
+</div>
+</div>
+</div>
+<div class="row mb-4 g-3">
+<div class="col-12">
+<button class="btn w-100 settings-item justify-content-start border-0" id="reset-to-default" style="text-align: left; color: inherit;" type="button">
+<span class="me-2">🔄</span> Reset to default
+                </button>
+</div>
+</div>
+</div>
+</div>
+<div class="container mt-5" id="articles-view">
+<p></p>
+<div class="container mt-4" id="19401612">
+<div class="row">
+<div class="col-10">
+<h2>International Journal of Press-Politics</h2>
+<p></p>
+</div>
+<div class="col-2">
+</div>
+</div>
+<div class="row">
+<div class="col-12 ps-4">
+<div class="collapse" id="collapse-19401612">
+</div><article class="article-card" id="10-1177-19401612261508639" role="article">
+<h3 class="article-card__title">Editorial Note for “Conspiracy Convergence? Tracing Characteristics and Dynamics of Conspiracy-Related Reporting in US Far-Right Hyperpartisan and Legacy Media.”</h3><p class="article-card__authors" title="Taberez Ahmed Neyazi">Taberez Ahmed Neyazi</p>
+<div class="article-card__actions">
+<button aria-label="Abstract not available" class="btn btn-secondary btn-sm" disabled="" type="button">
+            Abstract
+        </button>
+<a aria-label="Open full text in new tab" class="btn btn-secondary btn-sm" href="https://doi.org/10.1177/19401612261508639" rel="noopener noreferrer" target="_blank">
+            Full text
+        </a>
+<button aria-label="Get BibTeX citation" class="btn btn-secondary btn-sm btn-bibtex" data-doi="https://doi.org/10.1177/19401612261508639" type="button">
+            BibTeX
+        </button>
+</div>
+</article>
+<article class="article-card" id="10-1177-19401612261494396" role="article">
+<h3 class="article-card__title">The Hype Versus the Reality of Generative AI in Elections: The Case of the 2024 Indian Elections</h3><p class="article-card__authors" title="Simon Chauchard, Kiran Garimella">Simon Chauchard, Kiran Garimella</p>
+<div class="article-card__actions">
+<button aria-controls="abstract-10-1177-19401612261494396" aria-expanded="false" aria-label="Toggle abstract" class="btn btn-secondary btn-sm" data-bs-target="#abstract-10-1177-19401612261494396" data-bs-toggle="collapse" type="button">
+            Abstract
+        </button>
+<a aria-label="Open full text in new tab" class="btn btn-secondary btn-sm" href="https://doi.org/10.1177/19401612261494396" rel="noopener noreferrer" target="_blank">
+            Full text
+        </a>
+<button aria-label="Get BibTeX citation" class="btn btn-secondary btn-sm btn-bibtex" data-doi="https://doi.org/10.1177/19401612261494396" type="button">
+            BibTeX
+        </button>
+</div>
+<div class="article-card__abstract collapse collapse-article" id="abstract-10-1177-19401612261494396">
+        The 2024 Indian General Election was defined by pervasive warnings that generative AI would unleash a tsunami of deepfakes and fundamentally destabilize democratic processes. To empirically test these predictions, we analyzed over 5.5 million messages from more than 6,000 WhatsApp groups, obtained through a large-scale data donation project in India. Our findings reveal a profound disconnect between pre-election hype and ground truth: generative AI constituted only about 1.1 percent of the image dataset once corrected for the measured recall of our detection pipeline, a figure we treat as a lower bound, with no evidence of a viral “deepfake” epidemic. Furthermore, a qualitative taxonomy of this content reveals that the technology was rarely deployed for deception. Instead, it was primarily utilized for “phatic” labor—automating the production of hyper-stylized “Good Morning” greetings, religious iconography, and patriotic art. We argue that AI adoption was constrained by technological friction and by economic incentives, as traditional “cheapfakes” remained comparatively more cost-effective alternatives for political actors. These results challenge the prevailing focus on the threat of AI-driven messaging, suggesting that the technology may not always lead to epistemic disruption, but rather to the efficient reproduction of existing social rituals.
+    </div>
+</article>
+<article class="article-card" id="10-1177-19401612261503699" role="article">
+<h3 class="article-card__title">The Promises and Limits of Solutions Journalism: How Controversy Conditions Effects on Emotions and Attitudes in Response to News About Climate Change</h3><p class="article-card__authors" title="Adam Shehata, Kim Andersen, Mats Ekström, Emil Östlund">Adam Shehata, Kim Andersen, Mats Ekström, Emil Östlund</p>
+<div class="article-card__actions">
+<button aria-controls="abstract-10-1177-19401612261503699" aria-expanded="false" aria-label="Toggle abstract" class="btn btn-secondary btn-sm" data-bs-target="#abstract-10-1177-19401612261503699" data-bs-toggle="collapse" type="button">
+            Abstract
+        </button>
+<a aria-label="Open full text in new tab" class="btn btn-secondary btn-sm" href="https://doi.org/10.1177/19401612261503699" rel="noopener noreferrer" target="_blank">
+            Full text
+        </a>
+<button aria-label="Get BibTeX citation" class="btn btn-secondary btn-sm btn-bibtex" data-doi="https://doi.org/10.1177/19401612261503699" type="button">
+            BibTeX
+        </button>
+</div>
+<div class="article-card__abstract collapse collapse-article" id="abstract-10-1177-19401612261503699">
+        This study addresses an argument not considered in previous research on solutions journalism: that the emotional and attitudinal effects of solutions-focused news stories depend on the level of controversy of the solutions presented. Across two identically designed experiments focusing on reducing emissions from meat production (Study 1) and transportation (Study 2), we find that the promises of solutions journalism are conditioned by the real-world sociopolitical context in which it is embedded. Both levels of controversy and political predispositions among news consumers condition the effects of solutions journalism on the audience, even generating evidence of backfiring effects.
+    </div>
+</article>
+</div>
+</div>
+</div>
+<p></p>
+<div class="container mt-4" id="20563051">
+<div class="row">
+<div class="col-10">
+<h2>Social Media + Society</h2>
+<p></p>
+</div>
+<div class="col-2">
+<div class="float-end">
+<span data-bs-placement="bottom" data-bs-toggle="tooltip" title="Number of less relevant items hidden. Click to show.">
+<button aria-controls="collapseExample" aria-expanded="false" class="btn btn-secondary btn-sm" data-bs-target="#collapse-20563051" data-bs-toggle="collapse" type="button">
+              +1
+            </button>
+</span>
+</div>
+</div>
+</div>
+<div class="row">
+<div class="col-12 ps-4">
+<div class="collapse" id="collapse-20563051"><article class="article-card" id="10-1177-20563051261497545" role="article">
+<div class="article-card__header mb-2">
+<small class="text-muted"> Generic title: Not a research article </small>
+</div>
+<h3 class="article-card__title">Erratum to “Sharing the Alternative: The Role of Digital Platforms for Alternative News-Sharing Behavior”</h3><p class="article-card__authors" title=""></p>
+<div class="article-card__actions">
+<button aria-label="Abstract not available" class="btn btn-secondary btn-sm" disabled="" type="button">
+            Abstract
+        </button>
+<a aria-label="Open full text in new tab" class="btn btn-secondary btn-sm" href="https://doi.org/10.1177/20563051261497545" rel="noopener noreferrer" target="_blank">
+            Full text
+        </a>
+<button aria-label="Get BibTeX citation" class="btn btn-secondary btn-sm btn-bibtex" data-doi="https://doi.org/10.1177/20563051261497545" type="button">
+            BibTeX
+        </button>
+</div>
+</article>
+</div><article class="article-card" id="10-1177-20563051261505590" role="article">
+<h3 class="article-card__title">Managing Visibility in the Gray Zone: Quasi-Visibility and the Relational Practice of Algorithmic Resistance</h3><p class="article-card__authors" title="Boyuan Huangfu">Boyuan Huangfu</p>
+<div class="article-card__actions">
+<button aria-controls="abstract-10-1177-20563051261505590" aria-expanded="false" aria-label="Toggle abstract" class="btn btn-secondary btn-sm" data-bs-target="#abstract-10-1177-20563051261505590" data-bs-toggle="collapse" type="button">
+            Abstract
+        </button>
+<a aria-label="Open full text in new tab" class="btn btn-secondary btn-sm" href="https://doi.org/10.1177/20563051261505590" rel="noopener noreferrer" target="_blank">
+            Full text
+        </a>
+<button aria-label="Get BibTeX citation" class="btn btn-secondary btn-sm btn-bibtex" data-doi="https://doi.org/10.1177/20563051261505590" type="button">
+            BibTeX
+        </button>
+</div>
+<div class="article-card__abstract collapse collapse-article" id="abstract-10-1177-20563051261505590">
+        This article introduces the concept of quasi-visibility—a suspended, in-between condition that is neither fully visible nor entirely invisible—to challenge the binary presumption that has long dominated algorithmic visibility research. Drawing on textual analysis of 2,093 original Weibo posts and participant observation of the “naked child” incident, this study examines how algorithmic resistance unfolds under conditions of quasi-visibility. Our findings reveal two interconnected dimensions. In the actional dimension, users continuously recalibrate resistance through spatial appropriation and discursive maneuvering. In the relational dimension, they negotiate tensions with multiple actors through identity construction, boundary demarcation, and platform contestation. Theoretically, the article advances algorithmic resistance from a binary struggle “against invisibility” to a sustained practice of “managing visibility in the gray zone.” By foregrounding the lived experience of quasi-visibility, this study reveals how algorithmic resistance in China is not a unified collective act but a creative, sometimes concealed, and ambiguous political practice co-shaped by user groups, state censorship, platform governance, and the traffic economy.
+    </div>
+</article>
+<article class="article-card" id="10-1177-20563051261502615" role="article">
+<h3 class="article-card__title">Correctness Costs Credibility? The Emotional Loop in AI-Powered Fact-Checking</h3><p class="article-card__authors" title="Wenbo Zhao, Jingtai Tang">Wenbo Zhao, Jingtai Tang</p>
+<div class="article-card__actions">
+<button aria-controls="abstract-10-1177-20563051261502615" aria-expanded="false" aria-label="Toggle abstract" class="btn btn-secondary btn-sm" data-bs-target="#abstract-10-1177-20563051261502615" data-bs-toggle="collapse" type="button">
+            Abstract
+        </button>
+<a aria-label="Open full text in new tab" class="btn btn-secondary btn-sm" href="https://doi.org/10.1177/20563051261502615" rel="noopener noreferrer" target="_blank">
+            Full text
+        </a>
+<button aria-label="Get BibTeX citation" class="btn btn-secondary btn-sm btn-bibtex" data-doi="https://doi.org/10.1177/20563051261502615" type="button">
+            BibTeX
+        </button>
+</div>
+<div class="article-card__abstract collapse collapse-article" id="abstract-10-1177-20563051261502615">
+        Large language models (LLMs) are increasingly used for fact-checking, but the role of emotion in this process remains unclear. We propose an Emotional Loop in LLM-based fact-checking, in which the emotional cues in user prompts influence model responses, while the emotional tone of those responses shapes users’ subsequent evaluations. Across three studies, we examine this process in the context of partially false claims. Study 1 audits four widely accessible LLMs across 24,000 responses and shows that emotional prompts—especially negative ones—can improve LLMs’ accuracy in identifying partially false claims while also increasing the emotional intensity of their outputs. Studies 2 and 3 ( N = 400 and 299, respectively) examine how users evaluate emotionally framed LLM fact-checks. Across both studies, these evaluations depended on users’ own emotions. In particular, negatively toned replies undermined perceived credibility among users experiencing negative emotion. Together, these findings reveal what we term a “correctness costs credibility” paradox in the Emotional Loop: Emotional input can sharpen fact-checking judgments, while emotional spillover into model output may reduce perceived credibility under certain conditions. The Emotional Loop offers a process account of how emotion operates throughout artificial intelligence (AI)-mediated verification, highlighting the importance of considering both model performance and user reception in LLM-based fact-checking.
+    </div>
+</article>
+</div>
+</div>
+</div>
+<p></p>
+<div class="container mt-4" id="14614448">
+<div class="row">
+<div class="col-10">
+<h2>New Media &amp; Society</h2>
+<p></p>
+</div>
+<div class="col-2">
+</div>
+</div>
+<div class="row">
+<div class="col-12 ps-4">
+<div class="collapse" id="collapse-14614448">
+</div><article class="article-card" id="10-1177-14614448251391737" role="article">
+<h3 class="article-card__title">Mirror worlds and misogyny: A mixed-methods analysis of incel discourse across mainstream and alt-tech platforms</h3><p class="article-card__authors" title="Karmvir K Padda">Karmvir K Padda</p>
+<div class="article-card__actions">
+<button aria-controls="abstract-10-1177-14614448251391737" aria-expanded="false" aria-label="Toggle abstract" class="btn btn-secondary btn-sm" data-bs-target="#abstract-10-1177-14614448251391737" data-bs-toggle="collapse" type="button">
+            Abstract
+        </button>
+<a aria-label="Open full text in new tab" class="btn btn-secondary btn-sm" href="https://doi.org/10.1177/14614448251391737" rel="noopener noreferrer" target="_blank">
+            Full text
+        </a>
+<button aria-label="Get BibTeX citation" class="btn btn-secondary btn-sm btn-bibtex" data-doi="https://doi.org/10.1177/14614448251391737" type="button">
+            BibTeX
+        </button>
+</div>
+<div class="article-card__abstract collapse collapse-article" id="abstract-10-1177-14614448251391737">
+        This article analyzes incel discourse as both an affective and ideological system across mainstream and alt-tech platforms, specifically Reddit and Incels.is. Drawing on a Computational Grounded Theory approach, I combine BERTopic modeling with qualitative thematic discourse analysis to examine how incel communities convert despair, humiliation, and rage into epistemic claims about gender, power, and justice. The analysis identifies three recurring formations: biologized rejection, the “foid” logic, and glorified violence, which persist across platforms despite stark differences in moderation and visibility. Building on Naomi Klein’s theory of the Mirror World, I argue that alt-tech spaces do not invent new ideologies but stabilize, intensify, and ritualize misogynistic extremism. Incel discourse is not merely descriptive; it is productive, ontologizing emotional pain and transforming grievance into knowledge through repetition, resonance, and digital infrastructures. Conceptualized as an affective epistemology, this system shows how misogyny is foundational, making violence feel not only imaginable but morally justified.
+    </div>
+</article>
+<article class="article-card" id="10-1177-14614448251391738" role="article">
+<h3 class="article-card__title">The fringification of funding: Monetization strategies within the Italian anti-mainstream Telegramsphere</h3><p class="article-card__authors" title="Giovanni Boccia Artieri, Stefano Brilli, Valeria Donato, Nicola Righetti, Elisabetta Zurovac">Giovanni Boccia Artieri, Stefano Brilli, Valeria Donato, Nicola Righetti, Elisabetta Zurovac</p>
+<div class="article-card__actions">
+<button aria-controls="abstract-10-1177-14614448251391738" aria-expanded="false" aria-label="Toggle abstract" class="btn btn-secondary btn-sm" data-bs-target="#abstract-10-1177-14614448251391738" data-bs-toggle="collapse" type="button">
+            Abstract
+        </button>
+<a aria-label="Open full text in new tab" class="btn btn-secondary btn-sm" href="https://doi.org/10.1177/14614448251391738" rel="noopener noreferrer" target="_blank">
+            Full text
+        </a>
+<button aria-label="Get BibTeX citation" class="btn btn-secondary btn-sm btn-bibtex" data-doi="https://doi.org/10.1177/14614448251391738" type="button">
+            BibTeX
+        </button>
+</div>
+<div class="article-card__abstract collapse collapse-article" id="abstract-10-1177-14614448251391738">
+        This study examines monetization practices within the Italian anti- mainstream Telegramsphere. By situating these practices within the rise of Alt-Tech platforms and “fringification” dynamics, the article contributes to understanding how fringe publics sustain themselves. Based on a sample of 454 channels collected via Telegram’s “similar channels” feature, we investigated monetization methods, and the discursive frames used to legitimize them. We identified nine categories of monetization tools, along with a spectrum of rewards ranging from material incentives to intangible benefits. Five primary discursive frames shape administrators’ appeals for financial support: support independent knowledge, join the fight, support for demanding work, sense of belonging, and hacks and insider deals. While mainstream digital economy tools such as PayPal, crowdfunding, and merchandise sales dominate, it is the discursive framing—more than the payment method—that constructs oppositional identity and legitimizes funding.
+    </div>
+</article>
+<article class="article-card" id="10-1177-14614448251405274" role="article">
+<h3 class="article-card__title">Conspirative nudge: Visual dynamics, far-right engagement, and alt-tech infrastructures on Telegram during Brazil’s 2022 election day</h3><p class="article-card__authors" title="Elias C. Bitencourt, Paulo F. C. Fonseca, Eurico Matos, Letícia Cesarino, Leonardo F. Nascimento">Elias C. Bitencourt, Paulo F. C. Fonseca, Eurico Matos, Letícia Cesarino, Leonardo F. Nascimento</p>
+<div class="article-card__actions">
+<button aria-controls="abstract-10-1177-14614448251405274" aria-expanded="false" aria-label="Toggle abstract" class="btn btn-secondary btn-sm" data-bs-target="#abstract-10-1177-14614448251405274" data-bs-toggle="collapse" type="button">
+            Abstract
+        </button>
+<a aria-label="Open full text in new tab" class="btn btn-secondary btn-sm" href="https://doi.org/10.1177/14614448251405274" rel="noopener noreferrer" target="_blank">
+            Full text
+        </a>
+<button aria-label="Get BibTeX citation" class="btn btn-secondary btn-sm btn-bibtex" data-doi="https://doi.org/10.1177/14614448251405274" type="button">
+            BibTeX
+        </button>
+</div>
+<div class="article-card__abstract collapse collapse-article" id="abstract-10-1177-14614448251405274">
+        This study investigates how images circulated in Brazilian far-right Telegram groups during the 2022 presidential runoff. Combining transformer-based computer-vision clustering with qualitative analysis, we analysed 5,384 unique images within 78,032 visual messages across 373 public groups and channels, derived from an initial data set of 126,640 messages collected during election day. We identified four interconnected dynamics – synchronization of informational flows, segmented emotional mobilization, epistemic legitimacy fabrication, and creation of cross-platform repositories – that anchor visual practices within Telegram’s alt-tech infrastructure. These dynamics configure a sociotechnical environment we conceptualize as a conspirative nudge: a latent, distributed state of affairs that facilitates emergence of conspiratorial practices by rendering certain interpretations more temporally aligned, affectively resonant, and visually actionable. Our framework extends debates in political communication and platform studies by foregrounding how platform affordances and visual artefacts jointly enact conspiratorial environments beyond deliberate intervention.
+    </div>
+</article>
+<article class="article-card" id="10-1177-14614448251405281" role="article">
+<h3 class="article-card__title">Ports of illiberalism: Cross-platform diffusion of far right, conspiratorial, and reactionary Rumble videos on Facebook</h3><p class="article-card__authors" title="Fatima Gaw, Chloe R. Mortenson, Hoda Fakhari, Rod Abhari, Inaya Fatima Hussain, Ayse D. Lokmanoglu, Erik C. Nisbet">Fatima Gaw, Chloe R. Mortenson, Hoda Fakhari, Rod Abhari, Inaya Fatima Hussain, Ayse D. Lokmanoglu, Erik C. Nisbet</p>
+<div class="article-card__actions">
+<button aria-controls="abstract-10-1177-14614448251405281" aria-expanded="false" aria-label="Toggle abstract" class="btn btn-secondary btn-sm" data-bs-target="#abstract-10-1177-14614448251405281" data-bs-toggle="collapse" type="button">
+            Abstract
+        </button>
+<a aria-label="Open full text in new tab" class="btn btn-secondary btn-sm" href="https://doi.org/10.1177/14614448251405281" rel="noopener noreferrer" target="_blank">
+            Full text
+        </a>
+<button aria-label="Get BibTeX citation" class="btn btn-secondary btn-sm btn-bibtex" data-doi="https://doi.org/10.1177/14614448251405281" type="button">
+            BibTeX
+        </button>
+</div>
+<div class="article-card__abstract collapse collapse-article" id="abstract-10-1177-14614448251405281">
+        Alt-tech platforms like Rumble are a critical part of the illiberal public sphere where extremist and ideological communities converge. Despite their seeming isolation, alt-tech content penetrates big-tech platforms through parallel ports—socio-technical conduits that promote illiberal politics among mainstream audiences. This study develops an expanded typology of parallel ports based on their differentiated roles in cross-platform diffusion and applies it to the actor network sharing Rumble video links on Facebook. Using content and network analysis, it traces the systematic sharing of the most engaged Rumble video links from 2022 to 2023, identifying the actors and communities that sustain the Rumble–Facebook pipeline. Findings show that primary ports drive social media engagement while horizontal peripheral ports maintain ideological cohesion as central actors in the co-sharing network. Vertical peripheral ports, while less central, provide upward amplification. We discuss how alt-tech illiberal content penetrates big-tech platforms and its evolution as platform content moderation weakens.
+    </div>
+</article>
+<article class="article-card" id="10-1177-14614448261420827" role="article">
+<h3 class="article-card__title">Movement to mass-murder: Understanding online radicalisation in the alt-tech ecosystem through the ‘Passages’ of users from 4chan to 8chan</h3><p class="article-card__authors" title="Paul Jackson">Paul Jackson</p>
+<div class="article-card__actions">
+<button aria-controls="abstract-10-1177-14614448261420827" aria-expanded="false" aria-label="Toggle abstract" class="btn btn-secondary btn-sm" data-bs-target="#abstract-10-1177-14614448261420827" data-bs-toggle="collapse" type="button">
+            Abstract
+        </button>
+<a aria-label="Open full text in new tab" class="btn btn-secondary btn-sm" href="https://doi.org/10.1177/14614448261420827" rel="noopener noreferrer" target="_blank">
+            Full text
+        </a>
+<button aria-label="Get BibTeX citation" class="btn btn-secondary btn-sm btn-bibtex" data-doi="https://doi.org/10.1177/14614448261420827" type="button">
+            BibTeX
+        </button>
+</div>
+<div class="article-card__abstract collapse collapse-article" id="abstract-10-1177-14614448261420827">
+        This article explores mass user migrations between two alt-tech platforms: 4chan and 8chan, as a result of instances of perceived deplatforming surrounding Gamergate in 2014 and a series of mass-shootings in 2019. It finds that deplatforming can intensify online radicalisation by pushing prohibited behaviours and users to platforms more suited to their purposes and compounding commitments to what is prohibited. The article introduces the concept of ‘passages’ to help illustrate how migration events affect migrating parties and destination environments, showing that users embed their motivation for migration into their use of a novel environment in processes of environmental selection, ideational entrenchment and behavioural extension. Analysis is based on a large-scale study of 4chan’s ‘Politically Incorrect’ board, using mixed digital methods, which sees platform design and users’ interpretation of technocratic features work together to co-create structures of meaning, with platforms affording users particular features and users according platforms particular powers.
+    </div>
+</article>
+<article class="article-card" id="10-1177-14614448261424263" role="article">
+<h3 class="article-card__title">Reappropriating the old platform: Nested alternative practices in Chinese alt-tech spaces</h3><p class="article-card__authors" title="Luming Zhao, Xinyan Wang">Luming Zhao, Xinyan Wang</p>
+<div class="article-card__actions">
+<button aria-controls="abstract-10-1177-14614448261424263" aria-expanded="false" aria-label="Toggle abstract" class="btn btn-secondary btn-sm" data-bs-target="#abstract-10-1177-14614448261424263" data-bs-toggle="collapse" type="button">
+            Abstract
+        </button>
+<a aria-label="Open full text in new tab" class="btn btn-secondary btn-sm" href="https://doi.org/10.1177/14614448261424263" rel="noopener noreferrer" target="_blank">
+            Full text
+        </a>
+<button aria-label="Get BibTeX citation" class="btn btn-secondary btn-sm btn-bibtex" data-doi="https://doi.org/10.1177/14614448261424263" type="button">
+            BibTeX
+        </button>
+</div>
+<div class="article-card__abstract collapse collapse-article" id="abstract-10-1177-14614448261424263">
+        Recent scholarship on alt-tech emphasizes two formation paths: secession outside the mainstream and contestation within it. Building on this, we articulate an untheorized pathway: subsistence within the legacy platform. Drawing upon Shove’s social practice theory and employing netnography with 32 interviews, we examine China’s Tieba. Findings indicate that nostalgia for past Internet practices anchors further practice. Core members utilize Tieba’s BBS architecture and governance to appropriate part of this nominally neutral platform into alternative discursive spaces. We conceptualize this path as nested alternativity: (1) structural nesting, or embedding communities deep within platform hierarchies to maintain low visibility; and (2) discursive nesting, or subsisting through political compliance while pushing sociocultural boundaries. This case study foregrounds alt-tech not merely as a site property, but as a practice property, especially where political and economic constraints limit options.
+    </div>
+</article>
+<article class="article-card" id="10-1177-14614448261441623" role="article">
+<h3 class="article-card__title">Politics after persuasion: Reactionary politics in feed-based media environments – a conversation</h3><p class="article-card__authors" title="Alan Finlayson, Robert Topinka, Marc Tuters, Eugenia Siapera">Alan Finlayson, Robert Topinka, Marc Tuters, Eugenia Siapera</p>
+<div class="article-card__actions">
+<button aria-controls="abstract-10-1177-14614448261441623" aria-expanded="false" aria-label="Toggle abstract" class="btn btn-secondary btn-sm" data-bs-target="#abstract-10-1177-14614448261441623" data-bs-toggle="collapse" type="button">
+            Abstract
+        </button>
+<a aria-label="Open full text in new tab" class="btn btn-secondary btn-sm" href="https://doi.org/10.1177/14614448261441623" rel="noopener noreferrer" target="_blank">
+            Full text
+        </a>
+<button aria-label="Get BibTeX citation" class="btn btn-secondary btn-sm btn-bibtex" data-doi="https://doi.org/10.1177/14614448261441623" type="button">
+            BibTeX
+        </button>
+</div>
+<div class="article-card__abstract collapse collapse-article" id="abstract-10-1177-14614448261441623">
+        This article examines the transformation of political communication in feed-based media environments through a conversation with Alan Finlayson and Rob Topinka. It argues that prevailing models of persuasion are insufficient for understanding contemporary digital politics, where participation, repetition, and alignment increasingly structure how meaning is encountered. Rather than focusing on the transmission of messages, the discussion highlights how platform infrastructures organize communicative environments that shape orientation, affect, and political identification. Within these conditions, reactionary political forms appear particularly well suited to the logics of visibility, antagonism, and engagement that characterize contemporary platforms. The conversation situates these developments in relation to media and cultural theory, emphasizing the role of communicative environments in shaping plausibility and belief. The article concludes by considering implications for platform governance, suggesting that regulatory approaches oriented toward discrete actors struggle to address forms of influence that operate through distributed and infrastructural dynamics.
+    </div>
+</article>
+<article class="article-card" id="10-1177-14614448261443291" role="article">
+<h3 class="article-card__title">Alt-tech everywhere: From fringe platforms to infrastructural condition</h3><p class="article-card__authors" title="Marc Tuters, Eugenia Siapera">Marc Tuters, Eugenia Siapera</p>
+<div class="article-card__actions">
+<button aria-controls="abstract-10-1177-14614448261443291" aria-expanded="false" aria-label="Toggle abstract" class="btn btn-secondary btn-sm" data-bs-target="#abstract-10-1177-14614448261443291" data-bs-toggle="collapse" type="button">
+            Abstract
+        </button>
+<a aria-label="Open full text in new tab" class="btn btn-secondary btn-sm" href="https://doi.org/10.1177/14614448261443291" rel="noopener noreferrer" target="_blank">
+            Full text
+        </a>
+<button aria-label="Get BibTeX citation" class="btn btn-secondary btn-sm btn-bibtex" data-doi="https://doi.org/10.1177/14614448261443291" type="button">
+            BibTeX
+        </button>
+</div>
+<div class="article-card__abstract collapse collapse-article" id="abstract-10-1177-14614448261443291">
+        This special issue argues that so-called “alt-tech” has shifted from a fringe platform ecosystem into a broader infrastructural condition shaping contemporary political communication. While earlier research treated alt-tech as a parallel system emerging in response to mainstream content moderation, the contributions collected here show how its core logics—permissive governance, affective intensification, symbolic compression, and cross-platform circulation—now operate across the wider media environment. Drawing on cases from the United States, Europe, Latin America, and China, the issue demonstrates how alternative and mainstream infrastructures have become increasingly entangled, with practices and repertoires moving laterally across platforms. This transformation challenges models of political communication centered on persuasion and informational correction, foregrounding instead participation, alignment, and the infrastructural shaping of visibility. Under these conditions, political meaning is increasingly shaped by environments that privilege antagonism, repetition, and affective intensification.
+    </div>
+</article>
+<article class="article-card" id="10-1177-14614448261468207" role="article">
+<h3 class="article-card__title">‘Are we going the way of screwtube?’: Alt-tech imaginaries, platform infrastructuralization, and Rumble use during the 2024 US presidential election</h3><p class="article-card__authors" title="Anthony Kelly">Anthony Kelly</p>
+<div class="article-card__actions">
+<button aria-controls="abstract-10-1177-14614448261468207" aria-expanded="false" aria-label="Toggle abstract" class="btn btn-secondary btn-sm" data-bs-target="#abstract-10-1177-14614448261468207" data-bs-toggle="collapse" type="button">
+            Abstract
+        </button>
+<a aria-label="Open full text in new tab" class="btn btn-secondary btn-sm" href="https://doi.org/10.1177/14614448261468207" rel="noopener noreferrer" target="_blank">
+            Full text
+        </a>
+<button aria-label="Get BibTeX citation" class="btn btn-secondary btn-sm btn-bibtex" data-doi="https://doi.org/10.1177/14614448261468207" type="button">
+            BibTeX
+        </button>
+</div>
+<div class="article-card__abstract collapse collapse-article" id="abstract-10-1177-14614448261468207">
+        Alt-tech platforms constitute spaces of community building and ideological amplification for proponents of reactionary and far-right politics. As alt-tech platforms grow and scale, however, they can undergo infrastructural transformations—diversifying their operations while consolidating moderation, advertising, and governance practices. This can create tensions regarding user experiences and expectations of alt-tech. Drawing on a recursive, mixed-methods analysis of 76,280 user-generated replies to the videos of 3 leading pro-Trump influencers on the alt-tech platform Rumble in the period surrounding the 2024 US presidential election, this article describes how the ambits of alt-tech are discursively constituted in and through contestations over what can and should be done with media. Introducing the concept of alt-tech imaginaries to classify discursive articulations of the interests alt-tech platforms should serve, their proper relation(s) to authority, and the functionalities they should enable, the article addresses what happens when these ideas are confounded by infrastructural changes currently transforming Rumble.
+    </div>
+</article>
+<article class="article-card" id="10-1177-14614448261502556" role="article">
+<h3 class="article-card__title">Deplatforming health misinformers: How telegram is leveraged to foster collective identity and shared purpose in the alt-health community</h3><p class="article-card__authors" title="Nilou Davoudi, Jaigris Hodson, Victoria O’Meara">Nilou Davoudi, Jaigris Hodson, Victoria O’Meara</p>
+<div class="article-card__actions">
+<button aria-controls="abstract-10-1177-14614448261502556" aria-expanded="false" aria-label="Toggle abstract" class="btn btn-secondary btn-sm" data-bs-target="#abstract-10-1177-14614448261502556" data-bs-toggle="collapse" type="button">
+            Abstract
+        </button>
+<a aria-label="Open full text in new tab" class="btn btn-secondary btn-sm" href="https://doi.org/10.1177/14614448261502556" rel="noopener noreferrer" target="_blank">
+            Full text
+        </a>
+<button aria-label="Get BibTeX citation" class="btn btn-secondary btn-sm btn-bibtex" data-doi="https://doi.org/10.1177/14614448261502556" type="button">
+            BibTeX
+        </button>
+</div>
+<div class="article-card__abstract collapse collapse-article" id="abstract-10-1177-14614448261502556">
+        As the COVID-19 pandemic raged, mainstream social media platforms like Facebook and Instagram attempted to curb the spread of health misinformation by deplatforming prominent groups that trade in conspiracy theories and “alt-health” misinformation. Telegram, known for its anti-censorship ethos, became an important alternative venue for this type of content and the groups that spread it. Through a case study analysis of one alt-health organization’s Telegram channel, this paper asks: What communicative tactics are used on Telegram to promote, legitimize, and grow alt-health organizations’ influence in the context of their deplatforming from mainstream social media? Four key findings are identified: (a) censorship is framed as a credential, rather than a social and political reprimand; (b) a politics of crisis is cultivated wherein democracy and freedom of speech are understood as subject to concerted and acute attack by powerful enemies; (c) elite collusion and corruption from governments and corporate actors are framed as pervasive; and (d) positive messaging cataloging wins and allied commentary from actors in traditional venues of power and authority are employed with increasing regularity over time. Taken together, we argue that deplatforming from mainstream social media and regrouping on alt-tech platforms such as Telegram offer specific sociotechnical and discursive opportunities that can be leveraged toward increasing legitimacy and epistemic authority for these organizations. Implications for the governance of social media with regard to health misinformation and conspiracy theories are discussed.
+    </div>
+</article>
+</div>
+</div>
+</div>
+<p></p>
+<div class="container mt-4" id="19442866">
+<div class="row">
+<div class="col-10">
+<h2>Policy and Internet</h2>
+<p></p>
+</div>
+<div class="col-2">
+</div>
+</div>
+<div class="row">
+<div class="col-12 ps-4">
+<div class="collapse" id="collapse-19442866">
+</div><article class="article-card" id="10-1002-poi3-70070" role="article">
+<h3 class="article-card__title">What's Wrong With Claude's AI Constitution? The Limits of Corporate AI Self‐Governance</h3><p class="article-card__authors" title="Ralph Schroeder">Ralph Schroeder</p>
+<div class="article-card__actions">
+<button aria-controls="abstract-10-1002-poi3-70070" aria-expanded="false" aria-label="Toggle abstract" class="btn btn-secondary btn-sm" data-bs-target="#abstract-10-1002-poi3-70070" data-bs-toggle="collapse" type="button">
+            Abstract
+        </button>
+<a aria-label="Open full text in new tab" class="btn btn-secondary btn-sm" href="https://doi.org/10.1002/poi3.70070" rel="noopener noreferrer" target="_blank">
+            Full text
+        </a>
+<button aria-label="Get BibTeX citation" class="btn btn-secondary btn-sm btn-bibtex" data-doi="https://doi.org/10.1002/poi3.70070" type="button">
+            BibTeX
+        </button>
+</div>
+<div class="article-card__abstract collapse collapse-article" id="abstract-10-1002-poi3-70070">
+        Anthropic recently published a ‘constitution’ for its Claude AI model, a document that lays down ethical and other rules intended to make this AI behave well and avoid harms. In this paper I argue that this constitution is useful because it is couched in accessible language and anthropomorphizes Claude and so allows for comprehensive thinking about rules for AI. But I also argue that the constitution fails because it locates the ethics of Claude in the wrong place – an ethical all‐powerful being. In the paper, I argue AI should be understood as a large technological system that must be governed, like other systems with social consequences, across domains. Using the example of the mediated public arena, I show how AI functions as part of a media system – across content moderation, news, and democratic processes. In each case, it can be specified what kinds of rules are need for the proper functioning of the public arena. The paper concludes with more general reflections about how AI can be governed as a technological system, and how the ethical and social implications of AI should be conceptualized beyond ‘constitutions’.
+    </div>
+</article>
+</div>
+</div>
+</div>
+</div>
+<footer class="mt-auto">
+<div class="mt-auto py-3 text-center">
+<small class="text-muted"><a href="/privacy-notice">Privacy Notice</a></small>
+</div>
+</footer>
+
+</html>
