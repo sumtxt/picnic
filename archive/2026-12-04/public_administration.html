@@ -1,0 +1,850 @@
+<!DOCTYPE html>
+
+<html lang="en">
+<head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1" name="viewport"/>
+<meta content="A weekly basket with the latest published research in political science." name="description"/>
+<meta content="Moritz Marbach" name="author"/>
+<title>Paper Picnic 🧺: Public Administration</title>
+<!-- FOUC Prevention: Set theme before styles load -->
+<script>
+        (function () {
+            const theme = localStorage.getItem('theme') ||
+                (window.matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light');
+            document.documentElement.setAttribute('data-theme', theme);
+        })();
+    </script>
+<link href="./assets/vendor/css/inter-fonts.css" rel="stylesheet"/>
+<link href="/assets/icons/apple-touch-icon.png" rel="apple-touch-icon" sizes="180x180"/>
+<link href="/assets/icons/favicon-32x32.png" rel="icon" sizes="32x32" type="image/png"/>
+<link href="/assets/icons/favicon-16x16.png" rel="icon" sizes="16x16" type="image/png"/>
+<link href="/assets/icons/site.webmanifest" rel="manifest"/>
+<link color="#5bbad5" href="/assets/icons/safari-pinned-tab.svg" rel="mask-icon"/>
+<link href="/assets/icons/favicon.ico" rel="shortcut icon"/>
+<meta content="#da532c" name="msapplication-TileColor"/>
+<meta content="/assets/icons/browserconfig.xml" name="msapplication-config"/>
+<meta content="#ffffff" name="theme-color"/>
+<script src="./assets/vendor/js/jquery-3.7.1.min.js"></script>
+<script src="./assets/vendor/js/sortable-1.15.0.min.js"></script>
+<script src="./assets/vendor/js/bootstrap-5.3.3.bundle.min.js"></script>
+<script src="./assets/js/storage.js"></script>
+<script src="./assets/js/custom.js"></script>
+<link href="./assets/vendor/css/bootstrap-5.3.3.min.css" rel="stylesheet"/>
+<link href="./assets/css/custom.css" rel="stylesheet"/>
+
+</head>
+<body class="d-flex flex-column min-vh-100">
+</body>
+<svg style="display: none;" xmlns="http://www.w3.org/2000/svg">
+<symbol id="check2" viewbox="0 0 16 16">
+<path d="M13.854 3.646a.5.5 0 0 1 0 .708l-7 7a.5.5 0 0 1-.708 0l-3.5-3.5a.5.5 0 1 1 .708-.708L6.5 10.293l6.646-6.647a.5.5 0 0 1 .708 0z"></path>
+</symbol>
+<symbol id="circle-half" viewbox="0 0 16 16">
+<path d="M8 15A7 7 0 1 0 8 1v14zm0 1A8 8 0 1 1 8 0a8 8 0 0 1 0 16z"></path>
+</symbol>
+<symbol id="moon-stars" viewbox="0 0 16 16">
+<path d="M6 .278a.768.768 0 0 1 .08.858 7.208 7.208 0 0 0-.878 3.46c0 4.021 3.278 7.277 7.318 7.277.527 0 1.04-.055 1.533-.16a.787.787 0 0 1 .81.316.733.733 0 0 1-.031.893A8.349 8.349 0 0 1 8.344 16C3.734 16 0 12.286 0 7.71 0 4.266 2.114 1.312 5.124.06A.752.752 0 0 1 6 .278zM4.858 1.311A7.269 7.269 0 0 0 1.025 7.71c0 4.02 3.279 7.276 7.319 7.276a7.316 7.316 0 0 0 5.205-2.162c-.337.042-.68.063-1.029.063-4.61 0-8.343-3.714-8.343-8.29 0-1.167.242-2.278.681-3.286z"></path>
+<path d="M10.794 3.148a.217.217 0 0 1 .412 0l.387 1.162c.173.518.579.924 1.097 1.097l1.162.387a.217.217 0 0 1 0 .412l-1.162.387a1.734 1.734 0 0 0-1.097 1.097l-.387 1.162a.217.217 0 0 1-.412 0l-.387-1.162A1.734 1.734 0 0 0 9.31 6.593l-1.162-.387a.217.217 0 0 1 0-.412l1.162-.387a1.734 1.734 0 0 0 1.097-1.097l.387-1.162zM13.863.099a.145.145 0 0 1 .274 0l.258.774c.115.346.386.617.732.732l.774.258a.145.145 0 0 1 0 .274l-.774.258a1.156 1.156 0 0 0-.732.732l-.258.774a.145.145 0 0 1-.274 0l-.258-.774a1.156 1.156 0 0 0-.732-.732l-.774-.258a.145.145 0 0 1 0-.274l.774-.258c.346-.115.617-.386.732-.732L13.863.1z"></path>
+</symbol>
+<symbol id="sun" viewbox="0 0 16 16">
+<path d="M8 11a3 3 0 1 1 0-6 3 3 0 0 1 0 6zm0 1a4 4 0 1 0 0-8 4 4 0 0 0 0 8zM8 0a.5.5 0 0 1 .5.5v2a.5.5 0 0 1-1 0v-2A.5.5 0 0 1 8 0zm0 13a.5.5 0 0 1 .5.5v2a.5.5 0 0 1-1 0v-2A.5.5 0 0 1 8 13zm8-5a.5.5 0 0 1-.5.5h-2a.5.5 0 0 1 0-1h2a.5.5 0 0 1 .5.5zM3 8a.5.5 0 0 1-.5.5h-2a.5.5 0 0 1 0-1h2A.5.5 0 0 1 3 8zm10.657-5.657a.5.5 0 0 1 0 .707l-1.414 1.415a.5.5 0 1 1-.707-.708l1.414-1.414a.5.5 0 0 1 .707 0zm-9.193 9.193a.5.5 0 0 1 0 .707L3.05 13.657a.5.5 0 0 1-.707-.707l1.414-1.414a.5.5 0 0 1 .707 0zm9.193 2.121a.5.5 0 0 1-.707 0l-1.414-1.414a.5.5 0 0 1 .707-.707l1.414 1.414a.5.5 0 0 1 0 .707zM4.464 4.465a.5.5 0 0 1-.707 0L2.343 3.05a.5.5 0 1 1 .707-.707l1.414 1.414a.5.5 0 0 1 0 .708z"></path>
+</symbol>
+</svg>
+<div class="secondary-nav-bar" style="background: #f59e0b !important; color: #1a1a1a !important;">
+<div class="container-fluid d-flex justify-content-between align-items-center">
+<div>
+    📦 Archived edition · December 4, 2026 · You are viewing a past issue.
+    <a href="https://www.paper-picnic.com/" style="color: #1a1a1a; font-weight: 600; text-decoration: underline;">Go to current →</a>
+</div>
+<button aria-label="Toggle theme" class="btn btn-link p-0" id="bd-theme" style="color: var(--color-text-primary);" type="button">
+<svg class="bi theme-icon-active" fill="currentColor" height="16" width="16">
+<use href="#circle-half"></use>
+</svg>
+</button></div>
+</div>
+<nav class="navbar navbar-expand-lg navbar-custom fixed-top">
+<div class="container-fluid">
+<a class="navbar-brand" href="/archive/2026-12-04/">Paper Picnic 🧺</a>
+<button aria-controls="navbarCollapse" aria-expanded="false" aria-label="Toggle navigation" class="navbar-toggler" data-bs-target="#navbarCollapse" data-bs-toggle="collapse" type="button">
+<span class="navbar-toggler-icon"></span>
+</button>
+<div class="collapse navbar-collapse" id="navbarCollapse">
+<ul class="navbar-nav me-auto mb-2 mb-md-0">
+<li class="nav-item dropdown">
+<a aria-expanded="false" class="nav-link dropdown-toggle" data-bs-toggle="dropdown" href="#" id="politicsDropdown" role="button">
+                        Politics
+                    </a>
+<ul aria-labelledby="politicsDropdown" class="dropdown-menu">
+<li><a class="dropdown-item" href="/archive/2026-12-04/political_science">Political Science</a></li>
+<li><a class="dropdown-item" href="/archive/2026-12-04/public_administration">Public Administration</a></li>
+<li><a class="dropdown-item" href="/archive/2026-12-04/international_relations">International Relations</a></li>
+</ul>
+</li>
+<li class="nav-item">
+<a class="nav-link text-nowrap" href="/archive/2026-12-04/economics">
+                        Economics
+                    </a>
+</li>
+<li class="nav-item">
+<a class="nav-link text-nowrap" href="/archive/2026-12-04/sociology">
+                        Sociology
+                    </a>
+</li>
+<li class="nav-item">
+<a class="nav-link text-nowrap" href="/archive/2026-12-04/multidisciplinary">
+                        Multidisciplinary
+                    </a>
+</li>
+<li class="nav-item dropdown">
+<a aria-expanded="false" class="nav-link dropdown-toggle" data-bs-toggle="dropdown" href="#" id="navbarDropdown" role="button">
+                        More
+                    </a>
+<ul aria-labelledby="navbarDropdown" class="dropdown-menu">
+<li><a class="dropdown-item" href="/archive/2026-12-04/migration_studies">Migration Studies</a></li>
+<li><a class="dropdown-item" href="/archive/2026-12-04/communication_studies">Communication Studies</a></li>
+<li><a class="dropdown-item" href="/archive/2026-12-04/environmental_studies">Environmental Studies</a></li>
+<li><hr class="dropdown-divider"/></li>
+<li><a class="dropdown-item" href="/archive/2026-12-04/working_papers">
+<div>🔥 Working Papers</div>
+<small class="text-muted">SocArXiv/OSF Preprints</small>
+</a></li>
+</ul>
+</li>
+</ul>
+<ul class="navbar-nav ms-auto mb-2 mb-md-0 align-items-center"><li class="nav-item">
+<a aria-controls="settingsOffcanvas" class="nav-link text-nowrap" data-bs-toggle="offcanvas" href="#settingsOffcanvas" role="button">
+                        ⚙️ Customize
+                    </a>
+</li><li class="nav-item">
+<a aria-disabled="true" class="nav-link text-nowrap" style="pointer-events: none; opacity: 0.5; cursor: default;" tabindex="-1">
+                        📨 Notifications
+                    </a>
+</li>
+</ul>
+</div>
+</div>
+</nav><div class="filter-banner" id="filter-banner" style="display: none;">
+<div class="container-fluid d-flex justify-content-between align-items-center">
+<div class="filter-banner-text">
+<span id="filter-banner-icon">🔍</span>
+<span id="filter-banner-message">Filters active</span>
+</div>
+<div class="d-flex align-items-center gap-2">
+<a class="filter-banner-link" data-bs-toggle="offcanvas" href="#settingsOffcanvas">Edit filters</a>
+<button aria-label="Dismiss banner" class="filter-banner-dismiss" id="filter-banner-dismiss">×</button>
+</div>
+</div>
+</div>
+<!-- 7 * 24 * 60 * 60  =  -->
+<!-- 1 * 24 * 60 * 60  =  -->
+<div aria-labelledby="settingsOffcanvasLabel" class="offcanvas offcanvas-end" data-bs-backdrop="false" data-bs-scroll="true" id="settingsOffcanvas" tabindex="-1">
+<div class="offcanvas-header">
+<h5 class="offcanvas-title" id="settingsOffcanvasLabel">Customize</h5>
+<button aria-label="Close" class="btn-close" data-bs-dismiss="offcanvas" type="button"></button>
+</div>
+<div class="offcanvas-body">
+<div class="row mb-4 g-3">
+<div class="col-12">
+<div class="settings-item">
+<div class="form-check form-switch flex-grow-1">
+<input class="form-check-input" id="global-expand-abstracts" type="checkbox"/>
+<label class="form-check-label" for="global-expand-abstracts">📖 Expand abstracts</label>
+</div>
+</div>
+</div>
+</div>
+<hr/>
+<h6>Journals</h6>
+<div class="row g-2 mt-2" id="journal-settings-list">
+<div class="col-12 mb-2 draggable-item" data-id="15206688">
+<div class="journal-setting-item">
+<div class="drag-handle me-3 text-muted" style="cursor: grab;">
+<svg fill="none" height="20" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" viewbox="0 0 24 24" width="20">
+<circle cx="9" cy="5" r="1"></circle>
+<circle cx="9" cy="12" r="1"></circle>
+<circle cx="9" cy="19" r="1"></circle>
+<circle cx="15" cy="5" r="1"></circle>
+<circle cx="15" cy="12" r="1"></circle>
+<circle cx="15" cy="19" r="1"></circle>
+</svg>
+</div>
+<div class="form-check form-switch flex-grow-1">
+<input checked="" class="form-check-input journal-visibility" id="switch-15206688" type="checkbox"/>
+<label class="form-check-label text-truncate" for="switch-15206688" style="max-width: 300px;" title="Journal of Policy Analysis and Management">
+                            Journal of Policy Analysis and Management
+                        </label>
+</div>
+</div>
+</div>
+<div class="col-12 mb-2 draggable-item" data-id="10531858">
+<div class="journal-setting-item">
+<div class="drag-handle me-3 text-muted" style="cursor: grab;">
+<svg fill="none" height="20" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" viewbox="0 0 24 24" width="20">
+<circle cx="9" cy="5" r="1"></circle>
+<circle cx="9" cy="12" r="1"></circle>
+<circle cx="9" cy="19" r="1"></circle>
+<circle cx="15" cy="5" r="1"></circle>
+<circle cx="15" cy="12" r="1"></circle>
+<circle cx="15" cy="19" r="1"></circle>
+</svg>
+</div>
+<div class="form-check form-switch flex-grow-1">
+<input checked="" class="form-check-input journal-visibility" id="switch-10531858" type="checkbox"/>
+<label class="form-check-label text-truncate" for="switch-10531858" style="max-width: 300px;" title="Journal of Public Administration Research and Theory">
+                            Journal of Public Administration Research and Theory
+                        </label>
+</div>
+</div>
+</div>
+<div class="col-12 mb-2 draggable-item" data-id="00333352">
+<div class="journal-setting-item">
+<div class="drag-handle me-3 text-muted" style="cursor: grab;">
+<svg fill="none" height="20" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" viewbox="0 0 24 24" width="20">
+<circle cx="9" cy="5" r="1"></circle>
+<circle cx="9" cy="12" r="1"></circle>
+<circle cx="9" cy="19" r="1"></circle>
+<circle cx="15" cy="5" r="1"></circle>
+<circle cx="15" cy="12" r="1"></circle>
+<circle cx="15" cy="19" r="1"></circle>
+</svg>
+</div>
+<div class="form-check form-switch flex-grow-1">
+<input checked="" class="form-check-input journal-visibility" id="switch-00333352" type="checkbox"/>
+<label class="form-check-label text-truncate" for="switch-00333352" style="max-width: 300px;" title="Public Administration Review">
+                            Public Administration Review
+                        </label>
+</div>
+</div>
+</div>
+<div class="col-12 mb-2 draggable-item" data-id="14494035">
+<div class="journal-setting-item">
+<div class="drag-handle me-3 text-muted" style="cursor: grab;">
+<svg fill="none" height="20" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" viewbox="0 0 24 24" width="20">
+<circle cx="9" cy="5" r="1"></circle>
+<circle cx="9" cy="12" r="1"></circle>
+<circle cx="9" cy="19" r="1"></circle>
+<circle cx="15" cy="5" r="1"></circle>
+<circle cx="15" cy="12" r="1"></circle>
+<circle cx="15" cy="19" r="1"></circle>
+</svg>
+</div>
+<div class="form-check form-switch flex-grow-1">
+<input checked="" class="form-check-input journal-visibility" id="switch-14494035" type="checkbox"/>
+<label class="form-check-label text-truncate" for="switch-14494035" style="max-width: 300px;" title="Policy and Society">
+                            Policy and Society
+                        </label>
+</div>
+</div>
+</div>
+<div class="col-12 mb-2 draggable-item" data-id="13501763">
+<div class="journal-setting-item">
+<div class="drag-handle me-3 text-muted" style="cursor: grab;">
+<svg fill="none" height="20" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" viewbox="0 0 24 24" width="20">
+<circle cx="9" cy="5" r="1"></circle>
+<circle cx="9" cy="12" r="1"></circle>
+<circle cx="9" cy="19" r="1"></circle>
+<circle cx="15" cy="5" r="1"></circle>
+<circle cx="15" cy="12" r="1"></circle>
+<circle cx="15" cy="19" r="1"></circle>
+</svg>
+</div>
+<div class="form-check form-switch flex-grow-1">
+<input checked="" class="form-check-input journal-visibility" id="switch-13501763" type="checkbox"/>
+<label class="form-check-label text-truncate" for="switch-13501763" style="max-width: 300px;" title="Journal of European Public Policy">
+                            Journal of European Public Policy
+                        </label>
+</div>
+</div>
+</div>
+<div class="col-12 mb-2 draggable-item" data-id="0190292X">
+<div class="journal-setting-item">
+<div class="drag-handle me-3 text-muted" style="cursor: grab;">
+<svg fill="none" height="20" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" viewbox="0 0 24 24" width="20">
+<circle cx="9" cy="5" r="1"></circle>
+<circle cx="9" cy="12" r="1"></circle>
+<circle cx="9" cy="19" r="1"></circle>
+<circle cx="15" cy="5" r="1"></circle>
+<circle cx="15" cy="12" r="1"></circle>
+<circle cx="15" cy="19" r="1"></circle>
+</svg>
+</div>
+<div class="form-check form-switch flex-grow-1">
+<input checked="" class="form-check-input journal-visibility" id="switch-0190292X" type="checkbox"/>
+<label class="form-check-label text-truncate" for="switch-0190292X" style="max-width: 300px;" title="Policy Studies Journal">
+                            Policy Studies Journal
+                        </label>
+</div>
+</div>
+</div>
+<div class="col-12 mb-2 draggable-item" data-id="00333298">
+<div class="journal-setting-item">
+<div class="drag-handle me-3 text-muted" style="cursor: grab;">
+<svg fill="none" height="20" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" viewbox="0 0 24 24" width="20">
+<circle cx="9" cy="5" r="1"></circle>
+<circle cx="9" cy="12" r="1"></circle>
+<circle cx="9" cy="19" r="1"></circle>
+<circle cx="15" cy="5" r="1"></circle>
+<circle cx="15" cy="12" r="1"></circle>
+<circle cx="15" cy="19" r="1"></circle>
+</svg>
+</div>
+<div class="form-check form-switch flex-grow-1">
+<input checked="" class="form-check-input journal-visibility" id="switch-00333298" type="checkbox"/>
+<label class="form-check-label text-truncate" for="switch-00333298" style="max-width: 300px;" title="Public Administration">
+                            Public Administration
+                        </label>
+</div>
+</div>
+</div>
+<div class="col-12 mb-2 draggable-item" data-id="03055736">
+<div class="journal-setting-item">
+<div class="drag-handle me-3 text-muted" style="cursor: grab;">
+<svg fill="none" height="20" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" viewbox="0 0 24 24" width="20">
+<circle cx="9" cy="5" r="1"></circle>
+<circle cx="9" cy="12" r="1"></circle>
+<circle cx="9" cy="19" r="1"></circle>
+<circle cx="15" cy="5" r="1"></circle>
+<circle cx="15" cy="12" r="1"></circle>
+<circle cx="15" cy="19" r="1"></circle>
+</svg>
+</div>
+<div class="form-check form-switch flex-grow-1">
+<input checked="" class="form-check-input journal-visibility" id="switch-03055736" type="checkbox"/>
+<label class="form-check-label text-truncate" for="switch-03055736" style="max-width: 300px;" title="Policy and Politics">
+                            Policy and Politics
+                        </label>
+</div>
+</div>
+</div>
+<div class="col-12 mb-2 draggable-item" data-id="09521895">
+<div class="journal-setting-item">
+<div class="drag-handle me-3 text-muted" style="cursor: grab;">
+<svg fill="none" height="20" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" viewbox="0 0 24 24" width="20">
+<circle cx="9" cy="5" r="1"></circle>
+<circle cx="9" cy="12" r="1"></circle>
+<circle cx="9" cy="19" r="1"></circle>
+<circle cx="15" cy="5" r="1"></circle>
+<circle cx="15" cy="12" r="1"></circle>
+<circle cx="15" cy="19" r="1"></circle>
+</svg>
+</div>
+<div class="form-check form-switch flex-grow-1">
+<input checked="" class="form-check-input journal-visibility" id="switch-09521895" type="checkbox"/>
+<label class="form-check-label text-truncate" for="switch-09521895" style="max-width: 300px;" title="Governance">
+                            Governance
+                        </label>
+</div>
+</div>
+</div>
+<div class="col-12 mb-2 draggable-item" data-id="17485983">
+<div class="journal-setting-item">
+<div class="drag-handle me-3 text-muted" style="cursor: grab;">
+<svg fill="none" height="20" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" viewbox="0 0 24 24" width="20">
+<circle cx="9" cy="5" r="1"></circle>
+<circle cx="9" cy="12" r="1"></circle>
+<circle cx="9" cy="19" r="1"></circle>
+<circle cx="15" cy="5" r="1"></circle>
+<circle cx="15" cy="12" r="1"></circle>
+<circle cx="15" cy="19" r="1"></circle>
+</svg>
+</div>
+<div class="form-check form-switch flex-grow-1">
+<input checked="" class="form-check-input journal-visibility" id="switch-17485983" type="checkbox"/>
+<label class="form-check-label text-truncate" for="switch-17485983" style="max-width: 300px;" title="Regulation &amp; Governance">
+                            Regulation &amp; Governance
+                        </label>
+</div>
+</div>
+</div>
+</div>
+<div class="row mb-4 g-3">
+<div class="col-12">
+<button class="btn w-100 settings-item justify-content-start border-0" id="reset-to-default" style="text-align: left; color: inherit;" type="button">
+<span class="me-2">🔄</span> Reset to default
+                </button>
+</div>
+</div>
+</div>
+</div>
+<div class="container mt-5" id="articles-view">
+<p></p>
+<div class="container mt-4" id="15206688">
+<div class="row">
+<div class="col-10">
+<h2>Journal of Policy Analysis and Management</h2>
+<p></p>
+</div>
+<div class="col-2">
+<div class="float-end">
+<span data-bs-placement="bottom" data-bs-toggle="tooltip" title="Number of less relevant items hidden. Click to show.">
+<button aria-controls="collapseExample" aria-expanded="false" class="btn btn-secondary btn-sm" data-bs-target="#collapse-15206688" data-bs-toggle="collapse" type="button">
+              +1
+            </button>
+</span>
+</div>
+</div>
+</div>
+<div class="row">
+<div class="col-12 ps-4">
+<div class="collapse" id="collapse-15206688"><article class="article-card" id="10-1002-pam-70145" role="article">
+<div class="article-card__header mb-2">
+<small class="text-muted"> Generic title: Not a research article </small>
+</div>
+<h3 class="article-card__title">APPAM Announcements</h3><p class="article-card__authors" title=""></p>
+<div class="article-card__actions">
+<button aria-label="Abstract not available" class="btn btn-secondary btn-sm" disabled="" type="button">
+            Abstract
+        </button>
+<a aria-label="Open full text in new tab" class="btn btn-secondary btn-sm" href="https://doi.org/10.1002/pam.70145" rel="noopener noreferrer" target="_blank">
+            Full text
+        </a>
+<button aria-label="Get BibTeX citation" class="btn btn-secondary btn-sm btn-bibtex" data-doi="https://doi.org/10.1002/pam.70145" type="button">
+            BibTeX
+        </button>
+</div>
+</article>
+</div><article class="article-card" id="10-1002-pam-70144" role="article">
+<h3 class="article-card__title">Can Organ Allocation Policy Changes Improve Pediatric Kidney Transplant Outcomes? Evidence From Share 35</h3><p class="article-card__authors" title="Bethany Lemont">Bethany Lemont</p>
+<div class="article-card__actions">
+<button aria-controls="abstract-10-1002-pam-70144" aria-expanded="false" aria-label="Toggle abstract" class="btn btn-secondary btn-sm" data-bs-target="#abstract-10-1002-pam-70144" data-bs-toggle="collapse" type="button">
+            Abstract
+        </button>
+<a aria-label="Open full text in new tab" class="btn btn-secondary btn-sm" href="https://doi.org/10.1002/pam.70144" rel="noopener noreferrer" target="_blank">
+            Full text
+        </a>
+<button aria-label="Get BibTeX citation" class="btn btn-secondary btn-sm btn-bibtex" data-doi="https://doi.org/10.1002/pam.70144" type="button">
+            BibTeX
+        </button>
+</div>
+<div class="article-card__abstract collapse collapse-article" id="abstract-10-1002-pam-70144">
+        Kidney allocation policy in the United States attempts to match the expected survival of donated kidneys to that of recipients. However, there is limited causal evidence of the benefit of these expected survival matches. I study Share 35, a policy change that introduced an early form of expected survival matching through enhancing pediatric priority for younger deceased donor kidneys, to provide causal evidence on how this allocation policy's induced changes in wait time and kidney quality impact graft survival for pediatric patients. Using data from the Scientific Registry of Transplant Recipients, I find that despite pediatric patients receiving deceased donor transplants faster, with higher‐quality kidneys, they do not experience statistically significant improvements in graft survival.
+    </div>
+</article>
+<article class="article-card" id="10-1002-pam-70146" role="article">
+<h3 class="article-card__title">Forever Chemicals, Finite Trust: PFAS Detection and the Shift in California's Drinking Water Choices</h3><p class="article-card__authors" title="Mehdi Nemati, Lingxiao Wang, Kurt Schwabe">Mehdi Nemati, Lingxiao Wang, Kurt Schwabe</p>
+<div class="article-card__actions">
+<button aria-controls="abstract-10-1002-pam-70146" aria-expanded="false" aria-label="Toggle abstract" class="btn btn-secondary btn-sm" data-bs-target="#abstract-10-1002-pam-70146" data-bs-toggle="collapse" type="button">
+            Abstract
+        </button>
+<a aria-label="Open full text in new tab" class="btn btn-secondary btn-sm" href="https://doi.org/10.1002/pam.70146" rel="noopener noreferrer" target="_blank">
+            Full text
+        </a>
+<button aria-label="Get BibTeX citation" class="btn btn-secondary btn-sm btn-bibtex" data-doi="https://doi.org/10.1002/pam.70146" type="button">
+            BibTeX
+        </button>
+</div>
+<div class="article-card__abstract collapse collapse-article" id="abstract-10-1002-pam-70146">
+        We examine consumer responses to the public disclosure of PFAS testing results in California public drinking water systems, focusing on changes in household bottled water demand after contamination information became available. We combine PFAS detection data from the California State Water Resources Control Board with NielsenIQ household purchase data and estimate effects using difference‐in‐differences and triple‐difference models. We find that the public disclosure of PFAS detections increased monthly bottled water purchases by 14.27 gallons per household, a 215.5% increase relative to the treated group's pre‐disclosure mean. Monthly bottled water spending also increased by $17.57, or 189.4%. These findings suggest that households respond to drinking water safety information by taking costly avoidance actions to reduce perceived exposure risks, and that associated bottled water expenditures provide an informative but incomplete revealed‐preference measure of willingness to pay to reduce such risks. We also find larger increases in bottled water purchases among lower‐income households. This heterogeneity is consistent with environmental justice research showing that lower‐income communities often face greater baseline distrust in tap water quality and are more financially vulnerable to the costs of avoidance behavior. As states and public water systems consider strategies and funding mechanisms to address PFAS contamination, our findings provide evidence on how consumers respond to perceived drinking water risks and public safety information. The disproportionately large increase in bottled water spending among lower‐income households is particularly concerning, given growing policy attention to water affordability in California and nationally, as PFAS detection may compound existing financial burdens for households least able to absorb them.
+    </div>
+</article>
+</div>
+</div>
+</div>
+<p></p>
+<div class="container mt-4" id="10531858">
+<div class="row">
+<div class="col-10">
+<h2>Journal of Public Administration Research and Theory</h2>
+<p></p>
+</div>
+<div class="col-2">
+</div>
+</div>
+<div class="row">
+<div class="col-12 ps-4">
+<div class="collapse" id="collapse-10531858">
+</div><article class="article-card" id="10-1093-jopart-muag041" role="article">
+<h3 class="article-card__title">Written and Unwritten Burdens: Experimental Evidence on Nonprofit Perceptions of Government and Foundation Grant Applications</h3><p class="article-card__authors" title="Jongmin(Min) Lee, Jill Nicholson-Crotty">Jongmin(Min) Lee, Jill Nicholson-Crotty</p>
+<div class="article-card__actions">
+<button aria-controls="abstract-10-1093-jopart-muag041" aria-expanded="false" aria-label="Toggle abstract" class="btn btn-secondary btn-sm" data-bs-target="#abstract-10-1093-jopart-muag041" data-bs-toggle="collapse" type="button">
+            Abstract
+        </button>
+<a aria-label="Open full text in new tab" class="btn btn-secondary btn-sm" href="https://doi.org/10.1093/jopart/muag041" rel="noopener noreferrer" target="_blank">
+            Full text
+        </a>
+<button aria-label="Get BibTeX citation" class="btn btn-secondary btn-sm btn-bibtex" data-doi="https://doi.org/10.1093/jopart/muag041" type="button">
+            BibTeX
+        </button>
+</div>
+<div class="article-card__abstract collapse collapse-article" id="abstract-10-1093-jopart-muag041">
+        Government grants are essential revenue sources for U.S. nonprofits and key policy instruments for advancing public agendas. While prior research largely focuses on organizational outcomes of grant receipt, the application stage remains understudied due to limited access to administrative data. Understanding perceptions and behaviors at the application stage helps connect existing research on outcomes with the earlier stages of the grant process, enabling scholars and practitioners to design administrative systems that more effectively achieve intended outcomes. This study uses a survey experiment with U.S. health nonprofit employees (N = 512) and ordered logistic and logistic regression models to examine how nonprofits interpret burdens in the government grant application process. The experiment tests variation in willingness to apply and perceptions of grant rules across three sources of burden: grantor identity (government vs. foundation), reflecting pre-formed perceptions of unwritten burdens; application burden level, capturing written administrative demands; and mission misalignment, representing long-term burdens. Results indicate that high application burdens reduce willingness to apply and perceived rule reasonableness, while government grantor identity lowers willingness to apply, and effects of mission misalignment vary with organizations’ core services. These findings suggest that burden perceptions stem from both written and unwritten expectations in the application process, offering insights for designing more effective grant processes.
+    </div>
+</article>
+</div>
+</div>
+</div>
+<p></p>
+<div class="container mt-4" id="00333352">
+<div class="row">
+<div class="col-10">
+<h2>Public Administration Review</h2>
+<p></p>
+</div>
+<div class="col-2">
+</div>
+</div>
+<div class="row">
+<div class="col-12 ps-4">
+<div class="collapse" id="collapse-00333352">
+</div><article class="article-card" id="10-1111-puar-70237" role="article">
+<h3 class="article-card__title">Acting Ethically in Corrupt Environments</h3><p class="article-card__authors" title="Marylis C. Fantoni, David W. Hart, Eveline M. Miranda, Eva M. Witesman">Marylis C. Fantoni, David W. Hart, Eveline M. Miranda, Eva M. Witesman</p>
+<div class="article-card__actions">
+<button aria-controls="abstract-10-1111-puar-70237" aria-expanded="false" aria-label="Toggle abstract" class="btn btn-secondary btn-sm" data-bs-target="#abstract-10-1111-puar-70237" data-bs-toggle="collapse" type="button">
+            Abstract
+        </button>
+<a aria-label="Open full text in new tab" class="btn btn-secondary btn-sm" href="https://doi.org/10.1111/puar.70237" rel="noopener noreferrer" target="_blank">
+            Full text
+        </a>
+<button aria-label="Get BibTeX citation" class="btn btn-secondary btn-sm btn-bibtex" data-doi="https://doi.org/10.1111/puar.70237" type="button">
+            BibTeX
+        </button>
+</div>
+<div class="article-card__abstract collapse collapse-article" id="abstract-10-1111-puar-70237">
+        Government corruption is a global concern, costing the international economy trillions of dollars every year. While prior research has suggested a variety of organizational and institutional solutions, this exploratory study focuses on what public servants can do at the individual level to mitigate and even prevent corrupt practices. We report on tactics used by moral exemplars—people identified by third parties as maintaining personal integrity—in the face of systemic corruption. Through 73 semi‐structured interviews conducted with moral exemplars from 7 countries, we identified 12 major themes of tactics employed by the interviewees, which are described in depth in this article. We organize this “toolkit” of actions in temporal order (i.e., before an invitation to participate in corrupt activities, during such an invitation, and afterward). This examination of individual‐level anticorruption practices has implications for both practitioners and scholars.
+    </div>
+</article>
+<article class="article-card" id="10-1111-puar-70245" role="article">
+<h3 class="article-card__title">Postcolonial Discretion: How Colonial Legacies Shape Street‐Level Frontline Work in La Réunion</h3><p class="article-card__authors" title="Mathieu Molines, Matthieu Mifsud, Anthony Perrier">Mathieu Molines, Matthieu Mifsud, Anthony Perrier</p>
+<div class="article-card__actions">
+<button aria-controls="abstract-10-1111-puar-70245" aria-expanded="false" aria-label="Toggle abstract" class="btn btn-secondary btn-sm" data-bs-target="#abstract-10-1111-puar-70245" data-bs-toggle="collapse" type="button">
+            Abstract
+        </button>
+<a aria-label="Open full text in new tab" class="btn btn-secondary btn-sm" href="https://doi.org/10.1111/puar.70245" rel="noopener noreferrer" target="_blank">
+            Full text
+        </a>
+<button aria-label="Get BibTeX citation" class="btn btn-secondary btn-sm btn-bibtex" data-doi="https://doi.org/10.1111/puar.70245" type="button">
+            BibTeX
+        </button>
+</div>
+<div class="article-card__abstract collapse collapse-article" id="abstract-10-1111-puar-70245">
+        How does street‐level discretion operate where administration encounters a society marked by colonial history? Drawing on 38 interviews with frontline public servants in La Réunion, a French overseas territory shaped by slavery and colonial incorporation, this article develops the concept of postcolonial discretion. Positional discretion works on whose authority is presumed and whose must be established. Linguistic discretion governs which language an encounter proceeds in, and with it what the institution can know. Translational discretion restores the assumptions that administrative categories carry but that did not travel with the rule. These forms are postcolonial because the field itself was constituted through colonial state formation. The article argues that some conditions of discretion are historically inherited rather than organizationally produced.
+    </div>
+</article>
+<article class="article-card" id="10-1111-puar-70242" role="article">
+<h3 class="article-card__title">Media Reactions to Municipal Financial Performance: The Role of Informal and Formal Reference Points</h3><p class="article-card__authors" title="Pierre Donatella, Emmeli Runesson">Pierre Donatella, Emmeli Runesson</p>
+<div class="article-card__actions">
+<button aria-controls="abstract-10-1111-puar-70242" aria-expanded="false" aria-label="Toggle abstract" class="btn btn-secondary btn-sm" data-bs-target="#abstract-10-1111-puar-70242" data-bs-toggle="collapse" type="button">
+            Abstract
+        </button>
+<a aria-label="Open full text in new tab" class="btn btn-secondary btn-sm" href="https://doi.org/10.1111/puar.70242" rel="noopener noreferrer" target="_blank">
+            Full text
+        </a>
+<button aria-label="Get BibTeX citation" class="btn btn-secondary btn-sm btn-bibtex" data-doi="https://doi.org/10.1111/puar.70242" type="button">
+            BibTeX
+        </button>
+</div>
+<div class="article-card__abstract collapse collapse-article" id="abstract-10-1111-puar-70242">
+        Research on evaluations of government performance shows that citizens assess outcomes relative to reference points. We extend this literature by examining how informal and formal reference points influence media reactions to municipal financial performance. Our analysis is based on nearly 6000 news articles covering the finances of individual Swedish municipalities. Media reactions are captured using a GenAI‐generated sentiment score for each article, which we relate to municipal performance through fixed‐effects regressions. We provide evidence that media sentiment is more positive when outcomes exceed financial reference points, and that formal reference points (the approved budget and the balanced‐budget requirement) have estimated associations that are 1.4–4.5 times larger than those of informal ones (peer and historical comparisons). Nonparametric analyses show that the performance–sentiment relationship is nonlinear: sentiment is most responsive near the reference points, with the association weakening as performance moves farther away.
+    </div>
+</article>
+<article class="article-card" id="10-1111-puar-70244" role="article">
+<h3 class="article-card__title">Cumulative Physiological Stress Exposure and Public Service Motivation: Evidence From Hair Cortisol Concentrations</h3><p class="article-card__authors" title="Jan Wynen, Wouter Vandenabeele, Dries Van Doninck, Laurence Roosens, Christophe De Block">Jan Wynen, Wouter Vandenabeele, Dries Van Doninck, Laurence Roosens, Christophe De Block</p>
+<div class="article-card__actions">
+<button aria-controls="abstract-10-1111-puar-70244" aria-expanded="false" aria-label="Toggle abstract" class="btn btn-secondary btn-sm" data-bs-target="#abstract-10-1111-puar-70244" data-bs-toggle="collapse" type="button">
+            Abstract
+        </button>
+<a aria-label="Open full text in new tab" class="btn btn-secondary btn-sm" href="https://doi.org/10.1111/puar.70244" rel="noopener noreferrer" target="_blank">
+            Full text
+        </a>
+<button aria-label="Get BibTeX citation" class="btn btn-secondary btn-sm btn-bibtex" data-doi="https://doi.org/10.1111/puar.70244" type="button">
+            BibTeX
+        </button>
+</div>
+<div class="article-card__abstract collapse collapse-article" id="abstract-10-1111-puar-70244">
+        This study offers a new perspective on public service motivation (PSM) by examining its relationship with cumulative physiological stress exposure. We use cumulative cortisol exposure, measured through hair cortisol concentration (HCC), to capture sustained activation of the stress system among municipal officials. While PSM is often viewed as a positive force, prior research also links it to stress and burnout. Rather than treating stress exclusively as an outcome, we examine whether variation in physiological stress exposure is associated with different dimensions of PSM. Using longitudinal survey data, we find a U‐shaped association between cortisol exposure and affective PSM. No significant relationship emerges for nonaffective PSM. These findings suggest that sustained physiological stress exposure may correspond with both lower and higher levels of motivation, depending on its emotional component. By combining biological and attitudinal data, this study highlights the value of integrating neurobiological perspectives into public administration research.
+    </div>
+</article>
+<article class="article-card" id="10-1111-puar-70240" role="article">
+<h3 class="article-card__title">How Signals of Stewardship Motivation Counter Civil Service Politicization: Evidence From Trump‐Era Federal Workforce Policies</h3><p class="article-card__authors" title="Inkyu Kang, Danyao Li">Inkyu Kang, Danyao Li</p>
+<div class="article-card__actions">
+<button aria-controls="abstract-10-1111-puar-70240" aria-expanded="false" aria-label="Toggle abstract" class="btn btn-secondary btn-sm" data-bs-target="#abstract-10-1111-puar-70240" data-bs-toggle="collapse" type="button">
+            Abstract
+        </button>
+<a aria-label="Open full text in new tab" class="btn btn-secondary btn-sm" href="https://doi.org/10.1111/puar.70240" rel="noopener noreferrer" target="_blank">
+            Full text
+        </a>
+<button aria-label="Get BibTeX citation" class="btn btn-secondary btn-sm btn-bibtex" data-doi="https://doi.org/10.1111/puar.70240" type="button">
+            BibTeX
+        </button>
+</div>
+<div class="article-card__abstract collapse collapse-article" id="abstract-10-1111-puar-70240">
+        Politicians often portray civil servants as self‐interested and dangerously unelected to justify politicizing the bureaucracy, even though many civil servants are committed to serving as stewards of the public good. We argue that signals of civil servants' stewardship motivation can counteract the erosion of public support for the civil service caused by such rhetoric. In doing so, we highlight motivation as a public‐facing cue that shapes citizens' orientations toward professional bureaucracy, beyond its traditionally recognized role as an intra‐organizational factor of capacity and performance. Examining Trump‐era workforce policies aimed at weakening federal employees' civil service protection, we find that citizens show greater support for these policies when reminded that federal employees are “unelected,” even when warned that the policies risk losing skilled and experienced personnel. However, when citizens are also reminded that these employees are “strongly motivated to serve the public,” this rhetoric no longer increases support for these policies.
+    </div>
+</article>
+<article class="article-card" id="10-1111-puar-70235" role="article">
+<h3 class="article-card__title">(I Can Get More) Satisfaction: How Sector Switchers' Work and Income Satisfaction Evolve Over Time</h3><p class="article-card__authors" title="Sandra Henninger, Rick Vogel">Sandra Henninger, Rick Vogel</p>
+<div class="article-card__actions">
+<button aria-controls="abstract-10-1111-puar-70235" aria-expanded="false" aria-label="Toggle abstract" class="btn btn-secondary btn-sm" data-bs-target="#abstract-10-1111-puar-70235" data-bs-toggle="collapse" type="button">
+            Abstract
+        </button>
+<a aria-label="Open full text in new tab" class="btn btn-secondary btn-sm" href="https://doi.org/10.1111/puar.70235" rel="noopener noreferrer" target="_blank">
+            Full text
+        </a>
+<button aria-label="Get BibTeX citation" class="btn btn-secondary btn-sm btn-bibtex" data-doi="https://doi.org/10.1111/puar.70235" type="button">
+            BibTeX
+        </button>
+</div>
+<div class="article-card__abstract collapse collapse-article" id="abstract-10-1111-puar-70235">
+        Career transitions from the private to the public sector are increasingly welcomed to fill vacancies and bring in expertise, yet the gains and losses for sector switchers have rarely been studied. This study advances existing models of employer transitions beyond the descriptive pattern they have remained, proposing the mechanisms that underlie each phase and how the institutional features of public employment condition them. Drawing on German panel data, we examine how work and income satisfaction develop after moves from private to public organizations. Employees who switch to the public sector initially experience a more pronounced rise in work satisfaction than those changing employers within the private sector, without a more rapid decline in income satisfaction. Public employers thus appear to deliver on their value propositions strongly at first, though not more durably than private employers, a reminder that employer attractiveness is an ongoing responsibility across the employee life cycle.
+    </div>
+</article>
+</div>
+</div>
+</div>
+<p></p>
+<div class="container mt-4" id="13501763">
+<div class="row">
+<div class="col-10">
+<h2>Journal of European Public Policy</h2>
+<p></p>
+</div>
+<div class="col-2">
+</div>
+</div>
+<div class="row">
+<div class="col-12 ps-4">
+<div class="collapse" id="collapse-13501763">
+</div><article class="article-card" id="10-1080-13501763-2026-2759864" role="article">
+<h3 class="article-card__title">Beyond ‘all or nothing’: how policy design shapes attitudes towards irregular migrants</h3><p class="article-card__authors" title="Lutz Gschwind, Martin Ruhs, Anton Ahlén, Joakim Palme">Lutz Gschwind, Martin Ruhs, Anton Ahlén, Joakim Palme</p>
+<div class="article-card__actions">
+<button aria-label="Abstract not available" class="btn btn-secondary btn-sm" disabled="" type="button">
+            Abstract
+        </button>
+<a aria-label="Open full text in new tab" class="btn btn-secondary btn-sm" href="https://doi.org/10.1080/13501763.2026.2759864" rel="noopener noreferrer" target="_blank">
+            Full text
+        </a>
+<button aria-label="Get BibTeX citation" class="btn btn-secondary btn-sm btn-bibtex" data-doi="https://doi.org/10.1080/13501763.2026.2759864" type="button">
+            BibTeX
+        </button>
+</div>
+</article>
+</div>
+</div>
+</div>
+<p></p>
+<div class="container mt-4" id="0190292X">
+<div class="row">
+<div class="col-10">
+<h2>Policy Studies Journal</h2>
+<p></p>
+</div>
+<div class="col-2">
+<div class="float-end">
+<span data-bs-placement="bottom" data-bs-toggle="tooltip" title="Number of less relevant items hidden. Click to show.">
+<button aria-controls="collapseExample" aria-expanded="false" class="btn btn-secondary btn-sm" data-bs-target="#collapse-0190292X" data-bs-toggle="collapse" type="button">
+              +2
+            </button>
+</span>
+</div>
+</div>
+</div>
+<div class="row">
+<div class="col-12 ps-4">
+<div class="collapse" id="collapse-0190292X"><article class="article-card" id="10-1111-psj-70176" role="article">
+<div class="article-card__header mb-2">
+<small class="text-muted"> Generic title: Not a research article </small>
+</div>
+<h3 class="article-card__title">Issue Information</h3><p class="article-card__authors" title=""></p>
+<div class="article-card__actions">
+<button aria-label="Abstract not available" class="btn btn-secondary btn-sm" disabled="" type="button">
+            Abstract
+        </button>
+<a aria-label="Open full text in new tab" class="btn btn-secondary btn-sm" href="https://doi.org/10.1111/psj.70176" rel="noopener noreferrer" target="_blank">
+            Full text
+        </a>
+<button aria-label="Get BibTeX citation" class="btn btn-secondary btn-sm btn-bibtex" data-doi="https://doi.org/10.1111/psj.70176" type="button">
+            BibTeX
+        </button>
+</div>
+</article>
+<article class="article-card" id="10-1111-psj-v55-1" role="article">
+<div class="article-card__header mb-2">
+<small class="text-muted"> Generic title: Not a research article </small>
+</div>
+<h3 class="article-card__title"></h3><p class="article-card__authors" title=""></p>
+<div class="article-card__actions">
+<button aria-label="Abstract not available" class="btn btn-secondary btn-sm" disabled="" type="button">
+            Abstract
+        </button>
+<a aria-label="Open full text in new tab" class="btn btn-secondary btn-sm" href="https://doi.org/10.1111/psj.v55.1" rel="noopener noreferrer" target="_blank">
+            Full text
+        </a>
+<button aria-label="Get BibTeX citation" class="btn btn-secondary btn-sm btn-bibtex" data-doi="https://doi.org/10.1111/psj.v55.1" type="button">
+            BibTeX
+        </button>
+</div>
+</article>
+</div>
+</div>
+</div>
+</div>
+<p></p>
+<div class="container mt-4" id="03055736">
+<div class="row">
+<div class="col-10">
+<h2>Policy and Politics</h2>
+<p></p>
+</div>
+<div class="col-2">
+</div>
+</div>
+<div class="row">
+<div class="col-12 ps-4">
+<div class="collapse" id="collapse-03055736">
+</div><article class="article-card" id="10-1332-03055736y2026d000000114" role="article">
+<h3 class="article-card__title">Expertise in democratic and autocratising policy making</h3><p class="article-card__authors" title="Bishoy Zaki, Valérie Pattyn, Ellen Fobé, Sonja Blum">Bishoy Zaki, Valérie Pattyn, Ellen Fobé, Sonja Blum</p>
+<div class="article-card__actions">
+<button aria-label="Abstract not available" class="btn btn-secondary btn-sm" disabled="" type="button">
+            Abstract
+        </button>
+<a aria-label="Open full text in new tab" class="btn btn-secondary btn-sm" href="https://doi.org/10.1332/03055736y2026d000000114" rel="noopener noreferrer" target="_blank">
+            Full text
+        </a>
+<button aria-label="Get BibTeX citation" class="btn btn-secondary btn-sm btn-bibtex" data-doi="https://doi.org/10.1332/03055736y2026d000000114" type="button">
+            BibTeX
+        </button>
+</div>
+</article>
+</div>
+</div>
+</div>
+<p></p>
+<div class="container mt-4" id="09521895">
+<div class="row">
+<div class="col-10">
+<h2>Governance</h2>
+<p></p>
+</div>
+<div class="col-2">
+</div>
+</div>
+<div class="row">
+<div class="col-12 ps-4">
+<div class="collapse" id="collapse-09521895">
+</div><article class="article-card" id="10-1111-gove-70168" role="article">
+<h3 class="article-card__title">The Co‐Opted State: How Politicians’ Control Over Bureaucrats’ Careers Threatens Governance. By SarahBrierley, Cambridge: Cambridge University Press, 2026. 200 pp. ISBN: 978‐1‐009‐75725‐6</h3><p class="article-card__authors" title="Abdur Rahman">Abdur Rahman</p>
+<div class="article-card__actions">
+<button aria-label="Abstract not available" class="btn btn-secondary btn-sm" disabled="" type="button">
+            Abstract
+        </button>
+<a aria-label="Open full text in new tab" class="btn btn-secondary btn-sm" href="https://doi.org/10.1111/gove.70168" rel="noopener noreferrer" target="_blank">
+            Full text
+        </a>
+<button aria-label="Get BibTeX citation" class="btn btn-secondary btn-sm btn-bibtex" data-doi="https://doi.org/10.1111/gove.70168" type="button">
+            BibTeX
+        </button>
+</div>
+</article>
+<article class="article-card" id="10-1111-gove-70166" role="article">
+<h3 class="article-card__title">Learning From the Public: Can Governments Listen to Ordinary People?By DanielBerliner, Oxford: Oxford University Press, 2026. 240 pp. £88.00 (hb). ISBN: 978-0-19-899572-2</h3><p class="article-card__authors" title="Rupak Biswas, Santhosh Juvvaka">Rupak Biswas, Santhosh Juvvaka</p>
+<div class="article-card__actions">
+<button aria-controls="abstract-10-1111-gove-70166" aria-expanded="false" aria-label="Toggle abstract" class="btn btn-secondary btn-sm" data-bs-target="#abstract-10-1111-gove-70166" data-bs-toggle="collapse" type="button">
+            Abstract
+        </button>
+<a aria-label="Open full text in new tab" class="btn btn-secondary btn-sm" href="https://doi.org/10.1111/gove.70166" rel="noopener noreferrer" target="_blank">
+            Full text
+        </a>
+<button aria-label="Get BibTeX citation" class="btn btn-secondary btn-sm btn-bibtex" data-doi="https://doi.org/10.1111/gove.70166" type="button">
+            BibTeX
+        </button>
+</div>
+<div class="article-card__abstract collapse collapse-article" id="abstract-10-1111-gove-70166">
+        This review assesses Daniel Berliner's Learning from the Public, which treats the processing of citizen input as a neglected stage of participation. Its typology of processing is valuable for research and practice. However, the evidence is illustrative; the book does not separate weak capacity from unwillingness to listen, and thin coverage of the global South limits its general claims.
+    </div>
+</article>
+<article class="article-card" id="10-1111-gove-70167" role="article">
+<h3 class="article-card__title">State Capture in Latin America: A New Measurement Proposal and Evidence (2012–2024)</h3><p class="article-card__authors" title="Mario Hidalgo, Anabel Yanes‐Rojas, Jaime Baeza, Mateo Fierro‐Torres, Irma Jara‐Iñiguez, Sofía López‐Mera">Mario Hidalgo, Anabel Yanes‐Rojas, Jaime Baeza, Mateo Fierro‐Torres, Irma Jara‐Iñiguez, Sofía López‐Mera</p>
+<div class="article-card__actions">
+<button aria-controls="abstract-10-1111-gove-70167" aria-expanded="false" aria-label="Toggle abstract" class="btn btn-secondary btn-sm" data-bs-target="#abstract-10-1111-gove-70167" data-bs-toggle="collapse" type="button">
+            Abstract
+        </button>
+<a aria-label="Open full text in new tab" class="btn btn-secondary btn-sm" href="https://doi.org/10.1111/gove.70167" rel="noopener noreferrer" target="_blank">
+            Full text
+        </a>
+<button aria-label="Get BibTeX citation" class="btn btn-secondary btn-sm btn-bibtex" data-doi="https://doi.org/10.1111/gove.70167" type="button">
+            BibTeX
+        </button>
+</div>
+<div class="article-card__abstract collapse collapse-article" id="abstract-10-1111-gove-70167">
+        The Latin American State Capture Index (StCI‐LabTA) is proposed as a tool to measure the influence of particularistic interests in the State. Unlike other approaches focused on economic and political elites, this index incorporates the influence of the Armed Forces and subnational actors, including local elites and criminal groups. It consists of four dimensions: political, economic, military, and territorial capture. The index is constructed following a family resemblance logic among indicators, without differentiated weightings. It is applied to 18 Latin American countries between 2012 and 2024. The results reveal a heterogeneous region in which countries with professionalized bureaucracies and contained elites exhibit low levels of capture. In contrast, those with territorial fragmentation and weak institutional controls are more likely to be captured. Nevertheless, even the most robust democracies face sophisticated forms of capture through the strategic use of rules, corporate interference, and resource appropriation in critical contexts.
+    </div>
+</article>
+</div>
+</div>
+</div>
+<p></p>
+<div class="container mt-4" id="17485983">
+<div class="row">
+<div class="col-10">
+<h2>Regulation &amp; Governance</h2>
+<p></p>
+</div>
+<div class="col-2">
+</div>
+</div>
+<div class="row">
+<div class="col-12 ps-4">
+<div class="collapse" id="collapse-17485983">
+</div><article class="article-card" id="10-1111-rego-70231" role="article">
+<h3 class="article-card__title">Emotionalizing Reputational Audiences: An Affective‐Dynamic Framework for Bureaucratic Reputation in the Digital Era</h3><p class="article-card__authors" title="Moshe Maor">Moshe Maor</p>
+<div class="article-card__actions">
+<button aria-controls="abstract-10-1111-rego-70231" aria-expanded="false" aria-label="Toggle abstract" class="btn btn-secondary btn-sm" data-bs-target="#abstract-10-1111-rego-70231" data-bs-toggle="collapse" type="button">
+            Abstract
+        </button>
+<a aria-label="Open full text in new tab" class="btn btn-secondary btn-sm" href="https://doi.org/10.1111/rego.70231" rel="noopener noreferrer" target="_blank">
+            Full text
+        </a>
+<button aria-label="Get BibTeX citation" class="btn btn-secondary btn-sm btn-bibtex" data-doi="https://doi.org/10.1111/rego.70231" type="button">
+            BibTeX
+        </button>
+</div>
+<div class="article-card__abstract collapse collapse-article" id="abstract-10-1111-rego-70231">
+        This article advances an affective‐dynamic framework for analyzing bureaucratic reputation in an era of emotionalized politics and fragmented digital ecosystems. Moving beyond accounts centered on relatively stable reputational audiences, the framework identifies two mechanisms through which emotions shape bureaucratic reputation. First, emotions shape affective evaluative lenses rooted in emotional orientations such as fear, anger, and hope, which interact with institutional evaluative lenses grounded in expertise, performance, procedural fairness, and legality. Second, emotions shape the configuration of reputational audiences themselves by mobilizing new participants and fostering audience convergence, alignment, or fragmentation. Emotional anchoring, affective brokerage, and emotional diffusion specify processes through which these mechanisms operate. The framework therefore treats audience configurations not simply as exogenous inputs into reputational judgments but, under emotionally salient conditions, as outcomes of affective processes. It develops testable hypotheses and measurement strategies for examining the co‐evolution of reputational judgments, audience configurations, and agency responses, and for explaining patterns of reputational stability, volatility, and transformation.
+    </div>
+</article>
+<article class="article-card" id="10-1111-rego-70234" role="article">
+<h3 class="article-card__title">Cultural Capture Without Captors: How Regulators Undermined Their Own Independence at the Office of Thrift Supervision</h3><p class="article-card__authors" title="Alexandra Chesterfield, Alex Gillespie, Tom Reader">Alexandra Chesterfield, Alex Gillespie, Tom Reader</p>
+<div class="article-card__actions">
+<button aria-controls="abstract-10-1111-rego-70234" aria-expanded="false" aria-label="Toggle abstract" class="btn btn-secondary btn-sm" data-bs-target="#abstract-10-1111-rego-70234" data-bs-toggle="collapse" type="button">
+            Abstract
+        </button>
+<a aria-label="Open full text in new tab" class="btn btn-secondary btn-sm" href="https://doi.org/10.1111/rego.70234" rel="noopener noreferrer" target="_blank">
+            Full text
+        </a>
+<button aria-label="Get BibTeX citation" class="btn btn-secondary btn-sm btn-bibtex" data-doi="https://doi.org/10.1111/rego.70234" type="button">
+            BibTeX
+        </button>
+</div>
+<div class="article-card__abstract collapse collapse-article" id="abstract-10-1111-rego-70234">
+        Cultural capture implies captors : typically external corporations influencing regulators through cosy relationships and shared worldviews. But captors only interact with a subset of regulators. How does influence spread within a regulator to become cultural? We address this by analyzing the Office of Thrift Supervision (OTS), a paradigmatic case of cultural capture. Using private emails and public speeches, we identify “self‐capturing”: internal self‐censoring processes through which a regulator disables its own corrective capacity, rendering problems unrecognizable or unactionable. External factors enabled conversion at leadership level: the entry point. But conformity, driven by internal pressures, scaled capture throughout the hierarchy: frontline regulators suppressed known problems without themselves being converted or close to firms. Through institutionalization, these dynamics became self‐sustaining: capture without captors. Our findings reframe capture as an organizational learning failure, suggesting independence requires more than institutional separation from potential captors, but also internal mechanisms protecting dissent and enabling corrective action.
+    </div>
+</article>
+<article class="article-card" id="10-1111-rego-70232" role="article">
+<h3 class="article-card__title">The Emergence of Regulatory Innovation Experiments: An Optimal Matching Analysis of FinTech Sandboxes</h3><p class="article-card__authors" title="Ashenafi Biru, Alemayehu Molla, Bikesh Raj Upreti, Ahmad Alaassar">Ashenafi Biru, Alemayehu Molla, Bikesh Raj Upreti, Ahmad Alaassar</p>
+<div class="article-card__actions">
+<button aria-controls="abstract-10-1111-rego-70232" aria-expanded="false" aria-label="Toggle abstract" class="btn btn-secondary btn-sm" data-bs-target="#abstract-10-1111-rego-70232" data-bs-toggle="collapse" type="button">
+            Abstract
+        </button>
+<a aria-label="Open full text in new tab" class="btn btn-secondary btn-sm" href="https://doi.org/10.1111/rego.70232" rel="noopener noreferrer" target="_blank">
+            Full text
+        </a>
+<button aria-label="Get BibTeX citation" class="btn btn-secondary btn-sm btn-bibtex" data-doi="https://doi.org/10.1111/rego.70232" type="button">
+            BibTeX
+        </button>
+</div>
+<div class="article-card__abstract collapse collapse-article" id="abstract-10-1111-rego-70232">
+        FinTech sandboxes (FSBs) are regulatory innovation instruments designed to facilitate financial innovation while managing associated risks within controlled environments. Although FSBs have expanded globally, existing research treats their development and adoption as idiosyncratic and context‐specific, limiting systematic understanding of how they emerge. This study examines the emergence of FSBs as a processual phenomenon by identifying recurring activities and analyzing the extent to which their developmental sequences are regular or similar across jurisdictions. Drawing on the literature and the UK case, we derive five key processes (signaling, value creation, resourcing, learning, and governance) that characterize the discovery, sensemaking, and operationalization of FSBs as functioning regulatory innovation instruments. We analyze the regularity and sequential similarities of FSBs in the UK, Australia, Singapore, and Abu Dhabi using Optimal Frequency and Optimal Matching Analyses. Our findings reveal that FSB emergence is characterized by five recurring processes. These are signaling, value creation, resourcing, learning, and governance and unfold across three phases: conception, stabilization, and improvisation. While these processes exhibit consistent patterns across countries at an aggregate level, their sequencing becomes dissimilar over time, indicating differences in how jurisdictions operationalize regulatory innovation. These findings contribute a processual understanding of FSB emergence, suggesting that while FSBs draw on a common set of processes, their implementation is contextually adaptive. We develop a theoretical model that illustrates the antecedents, emergence, and outcomes of regulatory sandboxes and discuss implications for regulatory innovation research and policy.
+    </div>
+</article>
+</div>
+</div>
+</div>
+</div>
+<footer class="mt-auto">
+<div class="mt-auto py-3 text-center">
+<small class="text-muted"><a href="/privacy-notice">Privacy Notice</a></small>
+</div>
+</footer>
+
+</html>
